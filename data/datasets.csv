@@ -1,0 +1,133 @@
+id,name,description,modality,curator,hf_id,url,wikidata,edition_of,version,based_on,has_part,wikibase_id
+common-crawl,Common Crawl,Open repository of web crawl data.,text,,,https://commoncrawl.org,,,,,,Q35
+webtext2,WebText2,Reddit-outbound-link web text corpus used for GPT-3.,text,,,,,,,,,Q36
+books1,Books1,Internet-based books corpus used for GPT-3.,text,,,,,,,,,Q37
+books2,Books2,Internet-based books corpus used for GPT-3.,text,,,,,,,,,Q38
+wikipedia,Wikipedia,"Free online encyclopedia, used as a training corpus.",text,,,,Q52,,,,,Q39
+the-pile,The Pile,825 GiB diverse open-source English text dataset by EleutherAI.,text,eleutherai,,,,,,,,Q40
+roots-corpus,ROOTS corpus,1.6 TB multilingual dataset assembled by the BigScience workshop for BLOOM.,text,,,,,,,,,Q41
+refinedweb-english,RefinedWeb-English,English subset of the RefinedWeb web corpus (Falcon).,text,technology-innovation-institute,,,,,,,,Q42
+refinedweb-europe,RefinedWeb-Europe,European-languages subset of the RefinedWeb web corpus (Falcon).,text,technology-innovation-institute,,,,,,,,Q43
+falcon-books-corpus,Falcon Books corpus,Books component of the Falcon training mix.,text,technology-innovation-institute,,,,,,,,Q44
+falcon-conversations-corpus,Falcon Conversations corpus,Conversation data (Reddit / StackOverflow / HackerNews) in the Falcon mix.,text,technology-innovation-institute,,,,,,,,Q45
+falcon-code-corpus,Falcon Code corpus,Source-code component of the Falcon training mix.,code,technology-innovation-institute,,,,,,,,Q46
+falcon-technical-corpus,Falcon Technical corpus,Technical sources (arXiv / PubMed / USPTO) in the Falcon mix.,text,technology-innovation-institute,,,,,,,,Q47
+fineweb,FineWeb,High-quality web crawl corpus by Hugging Face.,text,hugging-face,HuggingFaceFW/fineweb,,,,,,,Q48
+fineweb-edu,FineWeb-Edu,Education-filtered subset of FineWeb.,text,hugging-face,HuggingFaceFW/fineweb-edu,,,,,fineweb,,Q49
+fineweb-hq,FineWeb-HQ,High-quality filtered variant of FineWeb by EPFL.,text,,epfml/FineWeb-HQ,,,,,fineweb,,Q50
+fineweb-2,FineWeb-2,Multilingual successor to FineWeb by Hugging Face.,text,hugging-face,HuggingFaceFW/fineweb-2,,,,,,,Q51
+fineweb2-hq,FineWeb2-HQ,High-quality filtered variant of FineWeb-2 by EPFL.,text,,epfml/FineWeb2-HQ,,,,,fineweb-2,,Q52
+dclm-baseline-1.0,DCLM-baseline-1.0,DataComp-LM baseline web corpus.,text,ml-foundations,mlfoundations/dclm-baseline-1.0,,,,,,,Q53
+dclm-edu,DCLM-Edu,Education-filtered variant of DCLM.,text,hugging-face,HuggingFaceTB/dclm-edu,,,,,dclm-baseline-1.0,,Q54
+the-stack-v2,The Stack v2,Large permissively-licensed source-code dataset by BigCode.,code,bigcode,bigcode/the-stack-v2,,,,,,,Q55
+the-stack-dedup,The Stack (dedup),Deduplicated source-code dataset by BigCode.,code,bigcode,bigcode/the-stack-dedup,,,,,,,Q56
+stack-edu,Stack-Edu,Education-filtered code subset derived from The Stack v2.,code,hugging-face,HuggingFaceTB/stack-edu,,,,,the-stack-v2,,Q57
+stackv2-edu-filtered,stackv2_edu_filtered,Education-filtered subset of The Stack v2 (Common Pile).,code,,common-pile/stackv2_edu_filtered,,,,,the-stack-v2,,Q58
+pes2o,peS2o,Cleaned corpus of open-access scientific papers (S2ORC) by AI2.,text,allen-institute-for-ai,allenai/peS2o,,,,,,,Q59
+finemath,FineMath,Mathematics-focused web corpus by Hugging Face.,text,hugging-face,HuggingFaceTB/finemath,,,,,,,Q60
+megamath,MegaMath,Large-scale mathematics corpus by LLM360.,text,llm360,LLM360/MegaMath,,,,,,,Q61
+smollm-corpus,SmolLM-Corpus,Pre-training corpus assembled for the SmolLM models.,text,hugging-face,HuggingFaceTB/smollm-corpus,,,,,,,Q62
+issues-kaggle-notebooks,issues-kaggle-notebooks,GitHub issues and Kaggle notebooks corpus.,text,hugging-face,HuggingFaceTB/issues-kaggle-notebooks,,,,,,,Q63
+stackexchange-2025-md,stackexchange_2025_md,StackExchange dump (2025) in markdown.,text,hugging-face,HuggingFaceTB/stackexchange_2025_md,,,,,,,Q64
+dolmino-mix-1124,Dolmino-mix-1124,Mid-training/annealing data mix (Nov 2024) by AI2; high-quality data resampled from OLMo-Mix plus added math/academic/instruction data.,text,allen-institute-for-ai,allenai/dolmino-mix-1124,,,,,olmo-mix-1124,,Q65
+smoltalk2,SmolTalk2,Instruction/chat SFT dataset for the SmolLM family.,text,hugging-face,HuggingFaceTB/smoltalk2,,,,,,,Q66
+openmathreasoning,OpenMathReasoning,Math reasoning dataset by NVIDIA.,text,nvidia,nvidia/OpenMathReasoning,,,,,,,Q67
+opencodereasoning,OpenCodeReasoning,Code reasoning dataset by NVIDIA.,code,nvidia,nvidia/OpenCodeReasoning,,,,,,,Q68
+naturalreasoning,NaturalReasoning,Reasoning dataset by Meta.,text,meta-ai,facebook/natural_reasoning,,,,,,,Q69
+euroblocks-sft-synthetic-1124,EuroBlocks-SFT-Synthetic-1124,Synthetic multilingual SFT dataset (UTTER project).,text,,utter-project/EuroBlocks-SFT-Synthetic-1124,,,,,,,Q70
+tulu-3-sft-olmo-2-mixture-0225,Tulu-3 SFT (OLMo-2 mixture 0225),SFT mixture from the Tulu-3 / OLMo-2 effort by AI2.,text,allen-institute-for-ai,allenai/tulu-3-sft-olmo-2-mixture-0225,,,,,,,Q71
+commercial-flan-collection-chain-of-thought,Commercial Flan Collection (Chain-of-Thought),Chain-of-thought subset of the commercial Flan collection.,text,,DataProvenanceInitiative/Commercial-Flan-Collection-Chain-Of-Though,,,,,,,Q72
+culturax,CulturaX,Multilingual dataset combining mC4 and OSCAR.,text,,uonlp/CulturaX,,,,,,mc4;oscar,Q73
+mc4,mC4,Multilingual C4 web corpus.,text,,,,,,,,,Q74
+oscar,OSCAR,Open multilingual web corpus.,text,,,,,,,,,Q75
+hplt-v2.0,HPLT v2.0,High Performance Language Technologies multilingual web corpus.,text,,HPLT/HPLT2.0_cleaned,,,hplt,,,,Q76
+slimpajama-627b,SlimPajama-627B,Deduplicated 627B-token version of RedPajama.,text,cerebras,cerebras/SlimPajama-627B,,,,,redpajama,,Q77
+redpajama,RedPajama,Open reproduction of the LLaMA training data mixture.,text,,,,,,,,,Q78
+parliamentary-discourse-corpus-korpus-dyskursu-parlamentarnego,Parliamentary Discourse Corpus (Korpus Dyskursu Parlamentarnego),Proceedings of the Polish parliament.,text,,,,,,,,,Q79
+science-library-biblioteka-nauki,Science Library (Biblioteka Nauki),Polish scientific literature repository.,text,,,,,,,,,Q80
+polish-court-rulings-legal-acts-and-regulations,"Polish court rulings, legal acts and regulations","Anonymized rulings, legal acts and regulations from Polish official journals and court gazettes.",text,,,,,,,,,Q81
+europeana,Europeana,European cultural heritage digital repository.,text,,,,,,,,,Q82
+polish-language-web-forums-thematic,Polish-language web forums (thematic),Thematic Polish-language web forum content.,text,,,,,,,,,Q83
+getty-images-licensed,Getty Images (licensed),Licensed image library used by Bria via direct partnership.,image,,,https://www.gettyimages.com,,,,,,Q84
+alamy-licensed,Alamy (licensed),Licensed stock image library used by Bria.,image,,,https://www.alamy.com,,,,,,Q85
+envato-licensed,Envato (licensed),Licensed creative-asset library used by Bria.,image,,,https://www.envato.com,,,,,,Q86
+olmo-mix-1124,OLMo-Mix-1124,"~3.9T-token pre-training mix for OLMo 2, drawn from DCLM, Dolma, StarCoder and Proof-Pile-2.",text,allen-institute-for-ai,allenai/olmo-mix-1124,,,,,,dclm-baseline-1.0;dolma;starcoder-data;proof-pile-2,Q87
+dolma,Dolma,Open 3T-token English corpus by AI2.,text,allen-institute-for-ai,allenai/dolma,,,,,,,Q88
+starcoder-data,StarCoder Data,"Permissively-licensed source-code dataset by BigCode, derived from The Stack.",code,bigcode,bigcode/starcoderdata,,,,,the-stack-dedup,,Q89
+proof-pile-2,Proof-Pile-2,Mathematics and proofs corpus by EleutherAI.,text,eleutherai,EleutherAI/proof-pile-2,,,,,,,Q90
+redpajama-data-v2,RedPajama-Data-v2,Large multilingual web corpus (v2) from the RedPajama project.,text,,,,,,,redpajama,,Q91
+arxiv,arXiv,"Open-access preprint repository, used as a text corpus.",text,,,,,,,,,Q92
+openwebmath,OpenWebMath,Web-sourced mathematics corpus.,text,,,,,,,,,Q93
+europarl,Europarl,Parallel corpus from European Parliament proceedings.,text,,,,,,,,,Q94
+paracrawl,ParaCrawl,Web-mined parallel corpus for European languages.,text,,,,,,,,,Q95
+euroblocks,EuroBlocks,Multilingual instruction-tuning collection (human + synthetic) used to post-train EuroLLM.,text,,,,,,,,,Q96
+opengpt-x-multilingual-corpus,OpenGPT-X multilingual corpus,Curated multilingual European pre-training corpus (~60% non-English) from publicly available sources.,text,opengpt-x,,,,,,,,Q97
+aya-dataset,Aya Dataset,Multilingual human-annotated instruction dataset.,text,,CohereForAI/aya_dataset,,,,,,,Q98
+aya-collection,Aya Collection,Large multilingual instruction collection (incl. translated FLAN-CoT).,text,,CohereForAI/aya_collection,,,,,,,Q99
+colossal-community-oscar,Colossal / Community OSCAR,Large multilingual web corpus (OSCAR lineage) used by Salamandra.,text,,,,,,,oscar,,Q100
+catalog,CATalog,"Largest open Catalan-language corpus, curated with the CURATE pipeline (BSC).",text,barcelona-supercomputing-center,,,,,,,,Q101
+finnish-web-curated-corpus,Finnish web/curated corpus,Finnish-language pre-training data curated by TurkuNLP / HPLT for the Poro and Viking models.,text,,,,,,,,,Q102
+common-corpus,Common Corpus,"Largest fully-open multilingual LLM dataset (>2T tokens) by Pleias; only public-domain or permissively-licensed text with documented provenance (scientific, legal/government, code, cultural-heritage).",text,pleias,PleIAs/common_corpus,,,,,,,Q103
+fineweb-edu-v1.0.0,FineWeb-Edu v1.0.0,Version 1.0.0 of FineWeb-Edu (used by Apertus).,,,,,,fineweb-edu,1.0.0,,,Q104
+fineweb-2-v2.0.1,FineWeb-2 v2.0.1,Version 2.0.1 of FineWeb-2 (used by Apertus).,,,,,,fineweb-2,2.0.1,,,Q105
+the-stack-dedup-v1.2,The Stack (dedup) v1.2,Version 1.2 of the deduplicated Stack (used by Apertus).,,,,,,the-stack-dedup,1.2,,,Q106
+nemotron-cc,Nemotron-CC,Filtered Common Crawl corpus family by NVIDIA.,text,,,https://data.commoncrawl.org/contrib/Nemotron/Nemotron-CC/index.html,,,,,,
+nemotron-cc-v2,Nemotron-CC v2,Second version of NVIDIA's filtered Common Crawl corpus.,text,,nvidia/Nemotron-CC-v2,,,nemotron-cc,,,,
+nemotron-cc-v2.1,Nemotron-CC v2.1,Version 2.1 of NVIDIA's filtered Common Crawl corpus.,text,,nvidia/Nemotron-CC-v2.1,,,nemotron-cc,,,,
+nemotron-pretraining-sft-v1,Nemotron-Pretraining-SFT-v1,Instruction-style pre-training data by NVIDIA.,text,,nvidia/Nemotron-Pretraining-SFT-v1,,,,,,,
+nemotron-pretraining-specialized-v1,Nemotron-Pretraining-Specialized-v1,Specialised pre-training data by NVIDIA.,text,,nvidia/Nemotron-Pretraining-Specialized-v1,,,,,,,
+nemotron-pretraining-code-v1,Nemotron-Pretraining-Code-v1,Curated code corpus by NVIDIA.,code,,nvidia/Nemotron-Pretraining-Code-v1,,,,,,,
+nemotron-post-training-dataset-v2,Nemotron-Post-Training-Dataset-v2,Post-training dataset by NVIDIA.,text,,nvidia/Nemotron-Post-Training-Dataset-v2,,,,,,,
+openmathinstruct-1,OpenMathInstruct-1,Math instruction tuning dataset by NVIDIA.,text,,nvidia/OpenMathInstruct-1,,,,,,,
+granary,Granary,Multilingual speech dataset for European languages by NVIDIA.,audio,,nvidia/Granary,,,,,,,
+hplt,HPLT,Multilingual web corpus family of the HPLT project.,text,,,https://hplt-project.org/datasets,,,,,,
+hplt-v3.0,HPLT v3.0,Third release of the HPLT multilingual web corpus.,text,,HPLT/HPLT3.0,,,hplt,,,,
+finepdfs,FinePDFs,"Text corpus extracted from web PDFs, by Hugging Face.",text,,HuggingFaceFW/finepdfs,,,,,,,
+finepdfs-edu,FinePDFs-Edu,Educational subset of FinePDFs.,text,,HuggingFaceFW/finepdfs-edu,,,,,finepdfs,,
+the-stack-v3,The Stack v3,Third generation of The Stack source-code dataset.,code,,HuggingFaceCode/stack-v3-train,,,,,,,
+mt-nemotron-cc-multisynt,MT-Nemotron-CC (MultiSynt),Machine translations of Nemotron-CC by the MultiSynt initiative.,text,,MultiSynt/MT-Nemotron-CC,,,,,nemotron-cc,,
+dolma-3-mix,Dolma 3 Mix,"Pre-training mix of Olmo 3 by AI2, mostly derived from Common Crawl.",text,,allenai/dolma3_mix-5.5T-1125,,,,,,,
+dolma-3-dolmino-mix,Dolma 3 Dolmino Mix,Mid-training mix of Olmo 3 by AI2.,text,,allenai/dolma3_dolmino_mix-100B-1125,,,,,,,
+dolci,Dolci,"Post-training data suite of Olmo 3 by AI2 (SFT, DPO and RL sets).",text,,allenai/Dolci-Think-RL,,,,,,,
+txt360,TxT360,Globally deduplicated pre-training corpus by LLM360.,text,,LLM360/TxT360,,,,,,,
+txt360-midas,TxT360-Midas,Mid-training dataset of K2-V2 by LLM360.,text,,LLM360/TxT360-Midas,,,,,txt360,,
+txt360-3efforts,TxT360-3efforts,Supervised fine-tuning dataset of K2-V2 by LLM360.,text,,LLM360/TxT360-3efforts,,,,,,,
+common-pile,Common Pile,Corpus of openly licensed and public domain text.,text,,,https://huggingface.co/common-pile,,,,,,
+stack-exchange-data-dump,Stack Exchange data dump,Public dump of the Stack Exchange Q&A sites.,text,,,https://archive.org/details/stackexchange,,,,,,
+synth,SYNTH,"Synthetic generalist dataset by Pleias, seeded mostly from Wikipedia.",text,,PleIAs/SYNTH,,,,,wikipedia,,
+infimm-webmath,InfiMM-WebMath,Mathematical web corpus.,text,,,,,,,,,
+mathpile-commercial,MathPile Commercial,"Mathematical corpus, commercially usable version.",text,,GAIR/MathPile_Commercial,,,,,,,
+openthoughts3-1.2m,OpenThoughts3-1.2M,Reasoning dataset by the OpenThoughts project.,text,,open-thoughts/OpenThoughts3-1.2M,,,,,,,
+claire-dialogue-corpora,Claire dialogue corpora,French and English dialogue corpora by OpenLLM France.,text,,OpenLLM-France/Claire-Dialogue-French-CC-BY-SA,,,,,,,
+croissantaligned,CroissantAligned,French-English parallel corpus.,text,,,,,,,,,
+paradocs,ParaDocs,Document-level parallel corpus.,text,,jhu-clsp/paradocs,,,,,,,
+project-gutenberg,Project Gutenberg,Library of public domain books.,text,,,https://www.gutenberg.org,,,,,,
+gallica,Gallica,Digitised monographs and press of the French national library.,text,,,https://gallica.bnf.fr,,,,,,
+hal,HAL,French open archive of academic publications.,text,,,https://hal.science,,,,,,
+plwordnet-slowosiec,plWordNet (Słowosieć),Polish lexical database.,text,,,http://plwordnet.pwr.wroc.pl/wordnet/,,,,,,
+finetranslations,FineTranslations,Translated web corpus by Hugging Face.,text,,HuggingFaceFW/finetranslations,,,,,,,
+multi-legal-pile,Multi_Legal_Pile,Multilingual legal corpus.,text,,joelniklaus/Multi_Legal_Pile,,,,,,,
+common-voice-24,Common Voice 24,Crowdsourced multilingual speech corpus by Mozilla.,audio,,,https://commonvoice.mozilla.org,,,,,,
+gigaspeech,GigaSpeech,English speech recognition corpus.,audio,,speechcolab/gigaspeech,,,,,,,
+peoples-speech,People's Speech,Large speech dataset by MLCommons.,audio,,MLCommons/peoples_speech,,,,,,,
+voxpopuli,VoxPopuli,Speech corpus from European Parliament sessions.,audio,,facebook/voxpopuli,,,,,,,
+libriheavy,Libriheavy,English read-speech corpus based on LibriVox audiobooks.,audio,,,https://github.com/k2-fsa/libriheavy,,,,,,
+omnilingual-asr-corpus,Omnilingual ASR Corpus,Massively multilingual speech corpus by Meta.,audio,,facebook/omnilingual-asr-corpus,,,,,,,
+mint-1t,MINT-1T,Interleaved image-text dataset.,multimodal,,,https://github.com/mlfoundations/MINT-1T,,,,,,
+recap-datacomp-1b,Recap-DataComp-1B,Recaptioned version of the DataComp-1B image-text dataset.,multimodal,,UCSC-VLAA/Recap-DataComp-1B,,,,,,,
+laion-aesthetics-12m,LAION-Aesthetics 12M,Aesthetics-filtered subset of LAION.,multimodal,,dclure/laion-aesthetics-12m-umap,,,,,,,
+llava-onevision-1.5-mid-training-85m,LLaVA-OneVision-1.5-Mid-Training-85M,Mid-training dataset for vision-language models.,multimodal,,mvp-lab/LLaVA-OneVision-1.5-Mid-Training-85M,,,,,,,
+medtrinity-25m,MedTrinity-25M,Medical image-text dataset.,multimodal,,UCSC-VLAA/MedTrinity-25M,,,,,,,
+commoncatalog-cc-by,CommonCatalog CC-BY,Creative Commons licensed Flickr images with captions.,multimodal,,common-canvas/commoncatalog-cc-by,,,,,,,
+pd12m,PD12M,Public domain image-text dataset by Spawning.,multimodal,,Spawning/PD12M,,,,,,,
+cc-news,CC-NEWS,News crawl by Common Crawl.,text,,,https://commoncrawl.org/blog/news-dataset-available,,,,,,
+essential-web-v1.0,Essential-Web v1.0,Labelled web corpus by Essential AI.,text,,EssentialAI/essential-web-v1.0,,,,,,,
+reddit-pushshift,Reddit (Pushshift),Reddit archive compiled by Pushshift.,text,,,https://files.pushshift.io/reddit/,,,,,,
+sec-edgar,SEC EDGAR,Filings submitted to the US Securities and Exchange Commission.,text,,,https://www.sec.gov/search-filings,,,,,,
+courtlistener,CourtListener,US court data by the Free Law Project.,text,,,https://www.courtlistener.com/help/api/bulk-data/,,,,,,
+lmsys-chat-1m,LMSYS-Chat-1M,One million user conversations with language models.,text,,lmsys/lmsys-chat-1m,,,,,,,
+wildchat-1m,WildChat-1M,"One million user conversations with ChatGPT, by AI2.",text,,allenai/WildChat-1M,,,,,,,
+miradata,MiraData,Video dataset with structured captions.,multimodal,,,,,,,,,
+laion-disco-12m,LAION-DISCO-12M,"Links to music on YouTube, by LAION.",audio,,laion/LAION-DISCO-12M,,,,,,,
+open-images,Open Images,Annotated image dataset by Google.,image,,,https://storage.googleapis.com/openimages/web/index.html,,,,,,
+conceptual-captions-3m,Conceptual Captions 3M,Image captioning dataset by Google.,multimodal,,,,,,,,,

@@ -1,9 +1,9 @@
 {
   "models": [
     {
-      "id": "Q107",
+      "id": "gpt-3",
       "label": "GPT-3",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q107",
+      "url": "https://arxiv.org/abs/2005.14165",
       "gpai": null,
       "paper": "https://arxiv.org/abs/2005.14165",
       "publication_date": "2020-05-28T00:00:00Z",
@@ -11,9 +11,9 @@
       "based_on": null
     },
     {
-      "id": "Q108",
+      "id": "gpt-neox-20b",
       "label": "GPT-NeoX-20B",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q108",
+      "url": "https://huggingface.co/EleutherAI/gpt-neox-20b",
       "gpai": null,
       "paper": "https://arxiv.org/pdf/2204.06745",
       "publication_date": "2022-02-09T00:00:00Z",
@@ -21,9 +21,9 @@
       "based_on": null
     },
     {
-      "id": "Q109",
+      "id": "bloom",
       "label": "BLOOM",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q109",
+      "url": "https://arxiv.org/abs/2211.05100",
       "gpai": null,
       "paper": "https://arxiv.org/abs/2211.05100",
       "publication_date": "2022-07-12T00:00:00Z",
@@ -31,9 +31,9 @@
       "based_on": null
     },
     {
-      "id": "Q110",
+      "id": "falcon-40b-7b",
       "label": "Falcon (40B / 7B)",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q110",
+      "url": "https://huggingface.co/tiiuae/falcon-40b",
       "gpai": null,
       "paper": null,
       "publication_date": "2023-05-25T00:00:00Z",
@@ -41,9 +41,9 @@
       "based_on": null
     },
     {
-      "id": "Q111",
+      "id": "bria",
       "label": "Bria",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q111",
+      "url": "https://drive.google.com/file/d/13BhHQhd7vcDArPmpBrl_b2FpdBqkYU4n/view",
       "gpai": "https://drive.google.com/file/d/13BhHQhd7vcDArPmpBrl_b2FpdBqkYU4n/view",
       "paper": null,
       "publication_date": "2025-06-26T00:00:00Z",
@@ -51,9 +51,9 @@
       "based_on": null
     },
     {
-      "id": "Q112",
+      "id": "smollm3",
       "label": "SmolLM3",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q112",
+      "url": "https://huggingface.co/spaces/hfmlsoc/smollm3-eu-data-transparency",
       "gpai": "https://huggingface.co/spaces/hfmlsoc/smollm3-eu-data-transparency",
       "paper": null,
       "publication_date": "2025-07-08T00:00:00Z",
@@ -61,9 +61,9 @@
       "based_on": null
     },
     {
-      "id": "Q113",
+      "id": "bielik",
       "label": "Bielik",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q113",
+      "url": "https://bielik.ai/downloads/Bielik%2011B%20v3%20EU%20Public%20Summary.pdf",
       "gpai": "https://bielik.ai/downloads/Bielik%2011B%20v3%20EU%20Public%20Summary.pdf",
       "paper": "https://arxiv.org/abs/2505.02410",
       "publication_date": "2025-07-30T00:00:00Z",
@@ -71,9 +71,9 @@
       "based_on": null
     },
     {
-      "id": "Q114",
+      "id": "apertus-70b",
       "label": "Apertus (70B)",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q114",
+      "url": "https://huggingface.co/swiss-ai/Apertus-70B-2509/blob/main/Apertus_EU_Public_Summary.pdf",
       "gpai": "https://huggingface.co/swiss-ai/Apertus-70B-2509/blob/main/Apertus_EU_Public_Summary.pdf",
       "paper": null,
       "publication_date": "2025-09-02T00:00:00Z",
@@ -81,9 +81,9 @@
       "based_on": null
     },
     {
-      "id": "Q116",
+      "id": "olmo-2",
       "label": "OLMo 2",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q116",
+      "url": "https://huggingface.co/allenai/OLMo-2-1124-7B",
       "gpai": null,
       "paper": "https://arxiv.org/abs/2501.00656",
       "publication_date": "2024-11-26T00:00:00Z",
@@ -91,9 +91,9 @@
       "based_on": null
     },
     {
-      "id": "Q117",
+      "id": "eurollm-9b-22b",
       "label": "EuroLLM (9B / 22B)",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q117",
+      "url": "https://arxiv.org/abs/2506.04079",
       "gpai": null,
       "paper": "https://arxiv.org/abs/2506.04079",
       "publication_date": "2024-12-02T00:00:00Z",
@@ -101,9 +101,9 @@
       "based_on": null
     },
     {
-      "id": "Q118",
+      "id": "teuken-7b",
       "label": "Teuken-7B",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q118",
+      "url": "https://huggingface.co/openGPT-X/Teuken-7B-instruct-v0.6",
       "gpai": null,
       "paper": null,
       "publication_date": "2024-11-26T00:00:00Z",
@@ -111,9 +111,9 @@
       "based_on": null
     },
     {
-      "id": "Q119",
+      "id": "salamandra",
       "label": "Salamandra",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q119",
+      "url": "https://huggingface.co/BSC-LT/salamandra-7b",
       "gpai": null,
       "paper": "https://arxiv.org/abs/2502.08489",
       "publication_date": "2024-09-30T00:00:00Z",
@@ -121,9 +121,9 @@
       "based_on": null
     },
     {
-      "id": "Q120",
+      "id": "poro-34b",
       "label": "Poro-34B",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q120",
+      "url": "https://huggingface.co/LumiOpen/Poro-34B",
       "gpai": null,
       "paper": "https://arxiv.org/abs/2404.01856",
       "publication_date": "2024-04-01T00:00:00Z",
@@ -131,9 +131,9 @@
       "based_on": null
     },
     {
-      "id": "Q121",
+      "id": "viking-33b",
       "label": "Viking-33B",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q121",
+      "url": "https://huggingface.co/LumiOpen/Viking-33B",
       "gpai": null,
       "paper": null,
       "publication_date": "2024-05-01T00:00:00Z",
@@ -141,956 +141,2271 @@
       "based_on": null
     },
     {
-      "id": "Q122",
+      "id": "pleias-1.0",
       "label": "Pleias 1.0",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q122",
-      "gpai": null,
+      "url": "https://pleias.ai/training-content/pleias-1",
+      "gpai": "https://pleias.ai/training-content/pleias-1",
       "paper": null,
       "publication_date": "2024-12-05T00:00:00Z",
       "knowledge_cutoff": null,
       "based_on": null
     },
     {
-      "id": "Q123",
+      "id": "phi-4",
       "label": "Phi-4",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q123",
+      "url": "https://huggingface.co/microsoft/phi-4/blob/main/data_summary_card.md",
       "gpai": "https://huggingface.co/microsoft/phi-4/blob/main/data_summary_card.md",
       "paper": null,
       "publication_date": "2024-12-12T00:00:00Z",
       "knowledge_cutoff": "2024-06-30T00:00:00Z",
       "based_on": null
+    },
+    {
+      "id": "olmo-3",
+      "label": "Olmo 3",
+      "url": "https://huggingface.co/allenai/Olmo-3-1125-32B",
+      "gpai": null,
+      "paper": "https://arxiv.org/abs/2512.13961",
+      "publication_date": "2025-11-20T00:00:00Z",
+      "knowledge_cutoff": "2024-12-01T00:00:00Z",
+      "based_on": null
+    },
+    {
+      "id": "k2-v2",
+      "label": "K2-V2",
+      "url": "https://huggingface.co/LLM360/K2-V2",
+      "gpai": null,
+      "paper": "https://www.llm360.ai/reports/K2_V2_report.pdf",
+      "publication_date": "2025-12-05T00:00:00Z",
+      "knowledge_cutoff": null,
+      "based_on": null
+    },
+    {
+      "id": "apertus-1.5",
+      "label": "Apertus 1.5",
+      "url": "https://github.com/swiss-ai/apertus-legal/blob/main/apertus_1.5/Apertus_1_5_EU_Public_Summary.pdf",
+      "gpai": "https://github.com/swiss-ai/apertus-legal/blob/main/apertus_1.5/Apertus_1_5_EU_Public_Summary.pdf",
+      "paper": null,
+      "publication_date": "2026-07-24T00:00:00Z",
+      "knowledge_cutoff": "2026-04-28T00:00:00Z",
+      "based_on": "apertus-70b"
+    },
+    {
+      "id": "prelude-9b",
+      "label": "Prelude 9B",
+      "url": "https://huggingface.co/openeurollm/prelude-base/blob/main/figures/Prelude-9b-Public_Summary_of_Training_Content_for_GeneralPurpose_AI_models.docx.pdf",
+      "gpai": "https://huggingface.co/openeurollm/prelude-base/blob/main/figures/Prelude-9b-Public_Summary_of_Training_Content_for_GeneralPurpose_AI_models.docx.pdf",
+      "paper": null,
+      "publication_date": "2026-12-02T00:00:00Z",
+      "knowledge_cutoff": null,
+      "based_on": null
+    },
+    {
+      "id": "luciole",
+      "label": "Luciole",
+      "url": "https://dl.labs.linagora.com/files/models/OpenLLM-France/AI_Act_summaries/Luciole_Base_Training_Content_Summary.pdf",
+      "gpai": "https://dl.labs.linagora.com/files/models/OpenLLM-France/AI_Act_summaries/Luciole_Base_Training_Content_Summary.pdf",
+      "paper": null,
+      "publication_date": "2026-06-02T00:00:00Z",
+      "knowledge_cutoff": null,
+      "based_on": null
+    },
+    {
+      "id": "pllum-2512",
+      "label": "PLLuM 2512",
+      "url": "https://huggingface.co/CYFRAGOVPL/PLLuM-12B-base-2512/blob/main/PLLuM_2512_base_Public_Summary_of_Training_Content.pdf",
+      "gpai": "https://huggingface.co/CYFRAGOVPL/PLLuM-12B-base-2512/blob/main/PLLuM_2512_base_Public_Summary_of_Training_Content.pdf",
+      "paper": null,
+      "publication_date": "2026-05-21T00:00:00Z",
+      "knowledge_cutoff": null,
+      "based_on": null
+    },
+    {
+      "id": "baguettotron-monad",
+      "label": "Baguettotron / Monad",
+      "url": "https://pleias.ai/training-content/baguettotron-monad",
+      "gpai": "https://pleias.ai/training-content/baguettotron-monad",
+      "paper": null,
+      "publication_date": "2025-11-10T00:00:00Z",
+      "knowledge_cutoff": null,
+      "based_on": null
+    },
+    {
+      "id": "kolibri-1",
+      "label": "Kolibri-1",
+      "url": "https://aleph-alpha.com/downloads/Kolibri_1_-_Sufficiently_Detailed_Summary.pdf",
+      "gpai": "https://aleph-alpha.com/downloads/Kolibri_1_-_Sufficiently_Detailed_Summary.pdf",
+      "paper": null,
+      "publication_date": "2026-10-03T00:00:00Z",
+      "knowledge_cutoff": null,
+      "based_on": null
+    },
+    {
+      "id": "domyn-large",
+      "label": "Domyn Large",
+      "url": "https://www.domyn.com/summary-of-training-data/domyn-large",
+      "gpai": "https://www.domyn.com/summary-of-training-data/domyn-large",
+      "paper": null,
+      "publication_date": "2026-03-20T00:00:00Z",
+      "knowledge_cutoff": "2024-09-01T00:00:00Z",
+      "based_on": null
+    },
+    {
+      "id": "fastwebmiia",
+      "label": "FastwebMIIA",
+      "url": "https://www.fastweb.it/grandi-aziende/artificial-intelligence/fastweb-miia/documentazione-trasparenza-ai/sintesi%20contenuti%20training.pdf",
+      "gpai": "https://www.fastweb.it/grandi-aziende/artificial-intelligence/fastweb-miia/documentazione-trasparenza-ai/sintesi%20contenuti%20training.pdf",
+      "paper": null,
+      "publication_date": "2025-05-29T00:00:00Z",
+      "knowledge_cutoff": null,
+      "based_on": null
+    },
+    {
+      "id": "nemotron-3-3.5",
+      "label": "Nemotron 3 / 3.5",
+      "url": "https://developer.download.nvidia.com/assets/nemo/docs/public-summary-of-training-content-for-nvidia-nemotron.pdf",
+      "gpai": "https://developer.download.nvidia.com/assets/nemo/docs/public-summary-of-training-content-for-nvidia-nemotron.pdf",
+      "paper": null,
+      "publication_date": "2025-12-15T00:00:00Z",
+      "knowledge_cutoff": null,
+      "based_on": null
+    },
+    {
+      "id": "gpt-6-astra",
+      "label": "GPT-6 Astra",
+      "url": "https://cdn.openai.com/pdf/gpt-6-astra-eu-ai-act-public-summary-of-training-content.pdf",
+      "gpai": "https://cdn.openai.com/pdf/gpt-6-astra-eu-ai-act-public-summary-of-training-content.pdf",
+      "paper": null,
+      "publication_date": "2026-09-03T00:00:00Z",
+      "knowledge_cutoff": null,
+      "based_on": null
+    },
+    {
+      "id": "claude-opus-5.5",
+      "label": "Claude Opus 5.5",
+      "url": "https://trust.anthropic.com/resources",
+      "gpai": "https://trust.anthropic.com/resources",
+      "paper": null,
+      "publication_date": "2026-09-22T00:00:00Z",
+      "knowledge_cutoff": null,
+      "based_on": null
+    },
+    {
+      "id": "gemini-3-pro",
+      "label": "Gemini 3 Pro",
+      "url": "https://gtt.harshp.com/archive/Gemini_2026_07_21.pdf",
+      "gpai": "https://gtt.harshp.com/archive/Gemini_2026_07_21.pdf",
+      "paper": null,
+      "publication_date": "2025-11-01T00:00:00Z",
+      "knowledge_cutoff": null,
+      "based_on": null
+    },
+    {
+      "id": "muse-spark",
+      "label": "Muse Spark",
+      "url": "https://transparency.meta.com/reports/regulatory-transparency-reports/",
+      "gpai": "https://transparency.meta.com/reports/regulatory-transparency-reports/",
+      "paper": null,
+      "publication_date": "2026-04-08T00:00:00Z",
+      "knowledge_cutoff": null,
+      "based_on": null
+    },
+    {
+      "id": "mai-thinking-1",
+      "label": "MAI-Thinking-1",
+      "url": "https://gtt.harshp.com/archive/MAI_Thinking_1_2026_09_11.pdf",
+      "gpai": "https://gtt.harshp.com/archive/MAI_Thinking_1_2026_09_11.pdf",
+      "paper": null,
+      "publication_date": "2026-08-12T00:00:00Z",
+      "knowledge_cutoff": null,
+      "based_on": null
+    },
+    {
+      "id": "nova-2-lite",
+      "label": "Nova 2 Lite",
+      "url": "https://docs.aws.amazon.com/ai/responsible-ai/nova-2-lite/overview.html",
+      "gpai": "https://docs.aws.amazon.com/ai/responsible-ai/nova-2-lite/overview.html",
+      "paper": null,
+      "publication_date": "2025-12-02T00:00:00Z",
+      "knowledge_cutoff": null,
+      "based_on": null
+    },
+    {
+      "id": "grok-4.5",
+      "label": "Grok 4.5",
+      "url": "https://media.x.ai/v1/website/public-summary-of-training-content-for-grok-4.5_8jul2026.docx-fc25014a.pdf",
+      "gpai": "https://media.x.ai/v1/website/public-summary-of-training-content-for-grok-4.5_8jul2026.docx-fc25014a.pdf",
+      "paper": null,
+      "publication_date": "2026-07-14T00:00:00Z",
+      "knowledge_cutoff": null,
+      "based_on": null
+    },
+    {
+      "id": "mistral-large-3",
+      "label": "Mistral Large 3",
+      "url": "https://legal.mistral.ai/ai-governance/models/mistral-large-3",
+      "gpai": "https://legal.mistral.ai/ai-governance/models/mistral-large-3",
+      "paper": null,
+      "publication_date": "2025-12-02T00:00:00Z",
+      "knowledge_cutoff": null,
+      "based_on": null
+    },
+    {
+      "id": "command-a-plus",
+      "label": "Command A+",
+      "url": "https://docs.cohere.com/docs/command-a-plus",
+      "gpai": "https://docs.cohere.com/docs/command-a-plus",
+      "paper": null,
+      "publication_date": "2026-05-20T00:00:00Z",
+      "knowledge_cutoff": null,
+      "based_on": null
+    },
+    {
+      "id": "deepseek-v4",
+      "label": "DeepSeek-V4",
+      "url": "https://cdn.deepseek.com/policies/DeepSeek_Template_for_the_Public_Summary_of_Training_Content_for_GeneralPurpose_AI_model.pdf",
+      "gpai": "https://cdn.deepseek.com/policies/DeepSeek_Template_for_the_Public_Summary_of_Training_Content_for_GeneralPurpose_AI_model.pdf",
+      "paper": null,
+      "publication_date": "2026-04-24T00:00:00Z",
+      "knowledge_cutoff": null,
+      "based_on": null
+    },
+    {
+      "id": "seed-2.0-pro",
+      "label": "Seed 2.0 Pro",
+      "url": "https://seed.bytedance.com/transparency",
+      "gpai": "https://seed.bytedance.com/transparency",
+      "paper": null,
+      "publication_date": "2026-03-01T00:00:00Z",
+      "knowledge_cutoff": null,
+      "based_on": null
+    },
+    {
+      "id": "minimax-m3",
+      "label": "MiniMax-M3",
+      "url": "https://file.cdn.minimax.io/public/0674772e-317a-4928-8af9-2489903d1c09.pdf",
+      "gpai": "https://file.cdn.minimax.io/public/0674772e-317a-4928-8af9-2489903d1c09.pdf",
+      "paper": null,
+      "publication_date": "2026-06-01T00:00:00Z",
+      "knowledge_cutoff": null,
+      "based_on": null
+    },
+    {
+      "id": "hy3",
+      "label": "Hy3",
+      "url": "https://hy.tencent.ai/legal/Hy3-Training-Data-Summary-20260820.pdf",
+      "gpai": "https://hy.tencent.ai/legal/Hy3-Training-Data-Summary-20260820.pdf",
+      "paper": null,
+      "publication_date": "2026-07-06T00:00:00Z",
+      "knowledge_cutoff": null,
+      "based_on": null
+    },
+    {
+      "id": "inkling",
+      "label": "Inkling",
+      "url": "https://thinkingmachines.ai/documents/inkling-public-summary-training-content.pdf",
+      "gpai": "https://thinkingmachines.ai/documents/inkling-public-summary-training-content.pdf",
+      "paper": null,
+      "publication_date": "2026-07-15T00:00:00Z",
+      "knowledge_cutoff": null,
+      "based_on": null
     }
   ],
   "datasets": [
     {
-      "id": "Q35",
+      "id": "common-crawl",
       "label": "Common Crawl",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q35",
+      "url": "https://commoncrawl.org",
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q36",
+      "id": "webtext2",
       "label": "WebText2",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q36",
+      "url": null,
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q37",
+      "id": "books1",
       "label": "Books1",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q37",
+      "url": null,
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q38",
+      "id": "books2",
       "label": "Books2",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q38",
+      "url": null,
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q39",
+      "id": "wikipedia",
       "label": "Wikipedia",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q39",
+      "url": null,
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q40",
+      "id": "the-pile",
       "label": "The Pile",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q40",
+      "url": null,
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q41",
+      "id": "roots-corpus",
       "label": "ROOTS corpus",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q41",
+      "url": null,
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q42",
+      "id": "refinedweb-english",
       "label": "RefinedWeb-English",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q42",
+      "url": null,
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q43",
+      "id": "refinedweb-europe",
       "label": "RefinedWeb-Europe",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q43",
+      "url": null,
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q44",
+      "id": "falcon-books-corpus",
       "label": "Falcon Books corpus",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q44",
+      "url": null,
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q45",
+      "id": "falcon-conversations-corpus",
       "label": "Falcon Conversations corpus",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q45",
+      "url": null,
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q46",
+      "id": "falcon-code-corpus",
       "label": "Falcon Code corpus",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q46",
+      "url": null,
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q47",
+      "id": "falcon-technical-corpus",
       "label": "Falcon Technical corpus",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q47",
+      "url": null,
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q48",
+      "id": "fineweb",
       "label": "FineWeb",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q48",
+      "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb",
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q49",
+      "id": "fineweb-edu",
       "label": "FineWeb-Edu",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q49",
+      "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu",
       "edition_of": null,
-      "based_on": "Q48"
+      "based_on": "fineweb"
     },
     {
-      "id": "Q50",
+      "id": "fineweb-hq",
       "label": "FineWeb-HQ",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q50",
+      "url": "https://huggingface.co/datasets/epfml/FineWeb-HQ",
       "edition_of": null,
-      "based_on": "Q48"
+      "based_on": "fineweb"
     },
     {
-      "id": "Q51",
+      "id": "fineweb-2",
       "label": "FineWeb-2",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q51",
+      "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2",
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q52",
+      "id": "fineweb2-hq",
       "label": "FineWeb2-HQ",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q52",
+      "url": "https://huggingface.co/datasets/epfml/FineWeb2-HQ",
       "edition_of": null,
-      "based_on": "Q51"
+      "based_on": "fineweb-2"
     },
     {
-      "id": "Q53",
+      "id": "dclm-baseline-1.0",
       "label": "DCLM-baseline-1.0",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q53",
+      "url": "https://huggingface.co/datasets/mlfoundations/dclm-baseline-1.0",
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q54",
+      "id": "dclm-edu",
       "label": "DCLM-Edu",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q54",
+      "url": "https://huggingface.co/datasets/HuggingFaceTB/dclm-edu",
       "edition_of": null,
-      "based_on": "Q53"
+      "based_on": "dclm-baseline-1.0"
     },
     {
-      "id": "Q55",
+      "id": "the-stack-v2",
       "label": "The Stack v2",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q55",
+      "url": "https://huggingface.co/datasets/bigcode/the-stack-v2",
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q56",
+      "id": "the-stack-dedup",
       "label": "The Stack (dedup)",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q56",
+      "url": "https://huggingface.co/datasets/bigcode/the-stack-dedup",
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q57",
+      "id": "stack-edu",
       "label": "Stack-Edu",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q57",
+      "url": "https://huggingface.co/datasets/HuggingFaceTB/stack-edu",
       "edition_of": null,
-      "based_on": "Q55"
+      "based_on": "the-stack-v2"
     },
     {
-      "id": "Q58",
+      "id": "stackv2-edu-filtered",
       "label": "stackv2_edu_filtered",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q58",
+      "url": "https://huggingface.co/datasets/common-pile/stackv2_edu_filtered",
       "edition_of": null,
-      "based_on": "Q55"
+      "based_on": "the-stack-v2"
     },
     {
-      "id": "Q59",
+      "id": "pes2o",
       "label": "peS2o",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q59",
+      "url": "https://huggingface.co/datasets/allenai/peS2o",
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q60",
+      "id": "finemath",
       "label": "FineMath",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q60",
+      "url": "https://huggingface.co/datasets/HuggingFaceTB/finemath",
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q61",
+      "id": "megamath",
       "label": "MegaMath",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q61",
+      "url": "https://huggingface.co/datasets/LLM360/MegaMath",
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q62",
+      "id": "smollm-corpus",
       "label": "SmolLM-Corpus",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q62",
+      "url": "https://huggingface.co/datasets/HuggingFaceTB/smollm-corpus",
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q63",
+      "id": "issues-kaggle-notebooks",
       "label": "issues-kaggle-notebooks",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q63",
+      "url": "https://huggingface.co/datasets/HuggingFaceTB/issues-kaggle-notebooks",
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q64",
+      "id": "stackexchange-2025-md",
       "label": "stackexchange_2025_md",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q64",
+      "url": "https://huggingface.co/datasets/HuggingFaceTB/stackexchange_2025_md",
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q65",
+      "id": "dolmino-mix-1124",
       "label": "Dolmino-mix-1124",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q65",
+      "url": "https://huggingface.co/datasets/allenai/dolmino-mix-1124",
       "edition_of": null,
-      "based_on": "Q87"
+      "based_on": "olmo-mix-1124"
     },
     {
-      "id": "Q66",
+      "id": "smoltalk2",
       "label": "SmolTalk2",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q66",
+      "url": "https://huggingface.co/datasets/HuggingFaceTB/smoltalk2",
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q67",
+      "id": "openmathreasoning",
       "label": "OpenMathReasoning",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q67",
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathReasoning",
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q68",
+      "id": "opencodereasoning",
       "label": "OpenCodeReasoning",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q68",
+      "url": "https://huggingface.co/datasets/nvidia/OpenCodeReasoning",
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q69",
+      "id": "naturalreasoning",
       "label": "NaturalReasoning",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q69",
+      "url": "https://huggingface.co/datasets/facebook/natural_reasoning",
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q70",
+      "id": "euroblocks-sft-synthetic-1124",
       "label": "EuroBlocks-SFT-Synthetic-1124",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q70",
+      "url": "https://huggingface.co/datasets/utter-project/EuroBlocks-SFT-Synthetic-1124",
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q71",
+      "id": "tulu-3-sft-olmo-2-mixture-0225",
       "label": "Tulu-3 SFT (OLMo-2 mixture 0225)",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q71",
+      "url": "https://huggingface.co/datasets/allenai/tulu-3-sft-olmo-2-mixture-0225",
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q72",
+      "id": "commercial-flan-collection-chain-of-thought",
       "label": "Commercial Flan Collection (Chain-of-Thought)",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q72",
+      "url": "https://huggingface.co/datasets/DataProvenanceInitiative/Commercial-Flan-Collection-Chain-Of-Though",
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q73",
+      "id": "culturax",
       "label": "CulturaX",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q73",
+      "url": "https://huggingface.co/datasets/uonlp/CulturaX",
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q74",
+      "id": "mc4",
       "label": "mC4",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q74",
+      "url": null,
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q75",
+      "id": "oscar",
       "label": "OSCAR",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q75",
+      "url": null,
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q76",
+      "id": "hplt-v2.0",
       "label": "HPLT v2.0",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q76",
-      "edition_of": null,
+      "url": "https://huggingface.co/datasets/HPLT/HPLT2.0_cleaned",
+      "edition_of": "hplt",
       "based_on": null
     },
     {
-      "id": "Q77",
+      "id": "slimpajama-627b",
       "label": "SlimPajama-627B",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q77",
+      "url": "https://huggingface.co/datasets/cerebras/SlimPajama-627B",
       "edition_of": null,
-      "based_on": "Q78"
+      "based_on": "redpajama"
     },
     {
-      "id": "Q78",
+      "id": "redpajama",
       "label": "RedPajama",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q78",
+      "url": null,
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q79",
+      "id": "parliamentary-discourse-corpus-korpus-dyskursu-parlamentarnego",
       "label": "Parliamentary Discourse Corpus (Korpus Dyskursu Parlamentarnego)",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q79",
+      "url": null,
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q80",
+      "id": "science-library-biblioteka-nauki",
       "label": "Science Library (Biblioteka Nauki)",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q80",
+      "url": null,
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q81",
+      "id": "polish-court-rulings-legal-acts-and-regulations",
       "label": "Polish court rulings, legal acts and regulations",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q81",
+      "url": null,
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q82",
+      "id": "europeana",
       "label": "Europeana",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q82",
+      "url": null,
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q83",
+      "id": "polish-language-web-forums-thematic",
       "label": "Polish-language web forums (thematic)",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q83",
+      "url": null,
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q84",
+      "id": "getty-images-licensed",
       "label": "Getty Images (licensed)",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q84",
+      "url": "https://www.gettyimages.com",
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q85",
+      "id": "alamy-licensed",
       "label": "Alamy (licensed)",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q85",
+      "url": "https://www.alamy.com",
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q86",
+      "id": "envato-licensed",
       "label": "Envato (licensed)",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q86",
+      "url": "https://www.envato.com",
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q87",
+      "id": "olmo-mix-1124",
       "label": "OLMo-Mix-1124",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q87",
+      "url": "https://huggingface.co/datasets/allenai/olmo-mix-1124",
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q88",
+      "id": "dolma",
       "label": "Dolma",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q88",
+      "url": "https://huggingface.co/datasets/allenai/dolma",
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q89",
+      "id": "starcoder-data",
       "label": "StarCoder Data",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q89",
+      "url": "https://huggingface.co/datasets/bigcode/starcoderdata",
       "edition_of": null,
-      "based_on": "Q56"
+      "based_on": "the-stack-dedup"
     },
     {
-      "id": "Q90",
+      "id": "proof-pile-2",
       "label": "Proof-Pile-2",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q90",
+      "url": "https://huggingface.co/datasets/EleutherAI/proof-pile-2",
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q91",
+      "id": "redpajama-data-v2",
       "label": "RedPajama-Data-v2",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q91",
+      "url": null,
       "edition_of": null,
-      "based_on": "Q78"
+      "based_on": "redpajama"
     },
     {
-      "id": "Q92",
+      "id": "arxiv",
       "label": "arXiv",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q92",
+      "url": null,
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q93",
+      "id": "openwebmath",
       "label": "OpenWebMath",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q93",
+      "url": null,
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q94",
+      "id": "europarl",
       "label": "Europarl",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q94",
+      "url": null,
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q95",
+      "id": "paracrawl",
       "label": "ParaCrawl",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q95",
+      "url": null,
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q96",
+      "id": "euroblocks",
       "label": "EuroBlocks",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q96",
+      "url": null,
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q97",
+      "id": "opengpt-x-multilingual-corpus",
       "label": "OpenGPT-X multilingual corpus",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q97",
+      "url": null,
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q98",
+      "id": "aya-dataset",
       "label": "Aya Dataset",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q98",
+      "url": "https://huggingface.co/datasets/CohereForAI/aya_dataset",
       "edition_of": null,
       "based_on": null
     },
     {
-      "id": "Q100",
-      "label": "Colossal / Community OSCAR",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q100",
-      "edition_of": null,
-      "based_on": "Q75"
-    },
-    {
-      "id": "Q101",
-      "label": "CATalog",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q101",
-      "edition_of": null,
-      "based_on": null
-    },
-    {
-      "id": "Q102",
-      "label": "Finnish web/curated corpus",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q102",
-      "edition_of": null,
-      "based_on": null
-    },
-    {
-      "id": "Q103",
-      "label": "Common Corpus",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q103",
-      "edition_of": null,
-      "based_on": null
-    },
-    {
-      "id": "Q104",
-      "label": "FineWeb-Edu v1.0.0",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q104",
-      "edition_of": "Q49",
-      "based_on": null
-    },
-    {
-      "id": "Q105",
-      "label": "FineWeb-2 v2.0.1",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q105",
-      "edition_of": "Q51",
-      "based_on": null
-    },
-    {
-      "id": "Q106",
-      "label": "The Stack (dedup) v1.2",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q106",
-      "edition_of": "Q56",
-      "based_on": null
-    },
-    {
-      "id": "Q99",
+      "id": "aya-collection",
       "label": "Aya Collection",
-      "url": "https://public-ai-data-sources.wikibase.cloud/entity/Q99",
+      "url": "https://huggingface.co/datasets/CohereForAI/aya_collection",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "colossal-community-oscar",
+      "label": "Colossal / Community OSCAR",
+      "url": null,
+      "edition_of": null,
+      "based_on": "oscar"
+    },
+    {
+      "id": "catalog",
+      "label": "CATalog",
+      "url": null,
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "finnish-web-curated-corpus",
+      "label": "Finnish web/curated corpus",
+      "url": null,
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "common-corpus",
+      "label": "Common Corpus",
+      "url": "https://huggingface.co/datasets/PleIAs/common_corpus",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "fineweb-edu-v1.0.0",
+      "label": "FineWeb-Edu v1.0.0",
+      "url": null,
+      "edition_of": "fineweb-edu",
+      "based_on": null
+    },
+    {
+      "id": "fineweb-2-v2.0.1",
+      "label": "FineWeb-2 v2.0.1",
+      "url": null,
+      "edition_of": "fineweb-2",
+      "based_on": null
+    },
+    {
+      "id": "the-stack-dedup-v1.2",
+      "label": "The Stack (dedup) v1.2",
+      "url": null,
+      "edition_of": "the-stack-dedup",
+      "based_on": null
+    },
+    {
+      "id": "nemotron-cc",
+      "label": "Nemotron-CC",
+      "url": "https://data.commoncrawl.org/contrib/Nemotron/Nemotron-CC/index.html",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "nemotron-cc-v2",
+      "label": "Nemotron-CC v2",
+      "url": "https://huggingface.co/datasets/nvidia/Nemotron-CC-v2",
+      "edition_of": "nemotron-cc",
+      "based_on": null
+    },
+    {
+      "id": "nemotron-cc-v2.1",
+      "label": "Nemotron-CC v2.1",
+      "url": "https://huggingface.co/datasets/nvidia/Nemotron-CC-v2.1",
+      "edition_of": "nemotron-cc",
+      "based_on": null
+    },
+    {
+      "id": "nemotron-pretraining-sft-v1",
+      "label": "Nemotron-Pretraining-SFT-v1",
+      "url": "https://huggingface.co/datasets/nvidia/Nemotron-Pretraining-SFT-v1",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "nemotron-pretraining-specialized-v1",
+      "label": "Nemotron-Pretraining-Specialized-v1",
+      "url": "https://huggingface.co/datasets/nvidia/Nemotron-Pretraining-Specialized-v1",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "nemotron-pretraining-code-v1",
+      "label": "Nemotron-Pretraining-Code-v1",
+      "url": "https://huggingface.co/datasets/nvidia/Nemotron-Pretraining-Code-v1",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "nemotron-post-training-dataset-v2",
+      "label": "Nemotron-Post-Training-Dataset-v2",
+      "url": "https://huggingface.co/datasets/nvidia/Nemotron-Post-Training-Dataset-v2",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "openmathinstruct-1",
+      "label": "OpenMathInstruct-1",
+      "url": "https://huggingface.co/datasets/nvidia/OpenMathInstruct-1",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "granary",
+      "label": "Granary",
+      "url": "https://huggingface.co/datasets/nvidia/Granary",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "hplt",
+      "label": "HPLT",
+      "url": "https://hplt-project.org/datasets",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "hplt-v3.0",
+      "label": "HPLT v3.0",
+      "url": "https://huggingface.co/datasets/HPLT/HPLT3.0",
+      "edition_of": "hplt",
+      "based_on": null
+    },
+    {
+      "id": "finepdfs",
+      "label": "FinePDFs",
+      "url": "https://huggingface.co/datasets/HuggingFaceFW/finepdfs",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "finepdfs-edu",
+      "label": "FinePDFs-Edu",
+      "url": "https://huggingface.co/datasets/HuggingFaceFW/finepdfs-edu",
+      "edition_of": null,
+      "based_on": "finepdfs"
+    },
+    {
+      "id": "the-stack-v3",
+      "label": "The Stack v3",
+      "url": "https://huggingface.co/datasets/HuggingFaceCode/stack-v3-train",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "mt-nemotron-cc-multisynt",
+      "label": "MT-Nemotron-CC (MultiSynt)",
+      "url": "https://huggingface.co/datasets/MultiSynt/MT-Nemotron-CC",
+      "edition_of": null,
+      "based_on": "nemotron-cc"
+    },
+    {
+      "id": "dolma-3-mix",
+      "label": "Dolma 3 Mix",
+      "url": "https://huggingface.co/datasets/allenai/dolma3_mix-5.5T-1125",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "dolma-3-dolmino-mix",
+      "label": "Dolma 3 Dolmino Mix",
+      "url": "https://huggingface.co/datasets/allenai/dolma3_dolmino_mix-100B-1125",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "dolci",
+      "label": "Dolci",
+      "url": "https://huggingface.co/datasets/allenai/Dolci-Think-RL",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "txt360",
+      "label": "TxT360",
+      "url": "https://huggingface.co/datasets/LLM360/TxT360",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "txt360-midas",
+      "label": "TxT360-Midas",
+      "url": "https://huggingface.co/datasets/LLM360/TxT360-Midas",
+      "edition_of": null,
+      "based_on": "txt360"
+    },
+    {
+      "id": "txt360-3efforts",
+      "label": "TxT360-3efforts",
+      "url": "https://huggingface.co/datasets/LLM360/TxT360-3efforts",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "common-pile",
+      "label": "Common Pile",
+      "url": "https://huggingface.co/common-pile",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "stack-exchange-data-dump",
+      "label": "Stack Exchange data dump",
+      "url": "https://archive.org/details/stackexchange",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "synth",
+      "label": "SYNTH",
+      "url": "https://huggingface.co/datasets/PleIAs/SYNTH",
+      "edition_of": null,
+      "based_on": "wikipedia"
+    },
+    {
+      "id": "infimm-webmath",
+      "label": "InfiMM-WebMath",
+      "url": null,
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "mathpile-commercial",
+      "label": "MathPile Commercial",
+      "url": "https://huggingface.co/datasets/GAIR/MathPile_Commercial",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "openthoughts3-1.2m",
+      "label": "OpenThoughts3-1.2M",
+      "url": "https://huggingface.co/datasets/open-thoughts/OpenThoughts3-1.2M",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "claire-dialogue-corpora",
+      "label": "Claire dialogue corpora",
+      "url": "https://huggingface.co/datasets/OpenLLM-France/Claire-Dialogue-French-CC-BY-SA",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "croissantaligned",
+      "label": "CroissantAligned",
+      "url": null,
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "paradocs",
+      "label": "ParaDocs",
+      "url": "https://huggingface.co/datasets/jhu-clsp/paradocs",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "project-gutenberg",
+      "label": "Project Gutenberg",
+      "url": "https://www.gutenberg.org",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "gallica",
+      "label": "Gallica",
+      "url": "https://gallica.bnf.fr",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "hal",
+      "label": "HAL",
+      "url": "https://hal.science",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "plwordnet-slowosiec",
+      "label": "plWordNet (Słowosieć)",
+      "url": "http://plwordnet.pwr.wroc.pl/wordnet/",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "finetranslations",
+      "label": "FineTranslations",
+      "url": "https://huggingface.co/datasets/HuggingFaceFW/finetranslations",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "multi-legal-pile",
+      "label": "Multi_Legal_Pile",
+      "url": "https://huggingface.co/datasets/joelniklaus/Multi_Legal_Pile",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "common-voice-24",
+      "label": "Common Voice 24",
+      "url": "https://commonvoice.mozilla.org",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "gigaspeech",
+      "label": "GigaSpeech",
+      "url": "https://huggingface.co/datasets/speechcolab/gigaspeech",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "peoples-speech",
+      "label": "People's Speech",
+      "url": "https://huggingface.co/datasets/MLCommons/peoples_speech",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "voxpopuli",
+      "label": "VoxPopuli",
+      "url": "https://huggingface.co/datasets/facebook/voxpopuli",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "libriheavy",
+      "label": "Libriheavy",
+      "url": "https://github.com/k2-fsa/libriheavy",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "omnilingual-asr-corpus",
+      "label": "Omnilingual ASR Corpus",
+      "url": "https://huggingface.co/datasets/facebook/omnilingual-asr-corpus",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "mint-1t",
+      "label": "MINT-1T",
+      "url": "https://github.com/mlfoundations/MINT-1T",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "recap-datacomp-1b",
+      "label": "Recap-DataComp-1B",
+      "url": "https://huggingface.co/datasets/UCSC-VLAA/Recap-DataComp-1B",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "laion-aesthetics-12m",
+      "label": "LAION-Aesthetics 12M",
+      "url": "https://huggingface.co/datasets/dclure/laion-aesthetics-12m-umap",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "llava-onevision-1.5-mid-training-85m",
+      "label": "LLaVA-OneVision-1.5-Mid-Training-85M",
+      "url": "https://huggingface.co/datasets/mvp-lab/LLaVA-OneVision-1.5-Mid-Training-85M",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "medtrinity-25m",
+      "label": "MedTrinity-25M",
+      "url": "https://huggingface.co/datasets/UCSC-VLAA/MedTrinity-25M",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "commoncatalog-cc-by",
+      "label": "CommonCatalog CC-BY",
+      "url": "https://huggingface.co/datasets/common-canvas/commoncatalog-cc-by",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "pd12m",
+      "label": "PD12M",
+      "url": "https://huggingface.co/datasets/Spawning/PD12M",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "cc-news",
+      "label": "CC-NEWS",
+      "url": "https://commoncrawl.org/blog/news-dataset-available",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "essential-web-v1.0",
+      "label": "Essential-Web v1.0",
+      "url": "https://huggingface.co/datasets/EssentialAI/essential-web-v1.0",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "reddit-pushshift",
+      "label": "Reddit (Pushshift)",
+      "url": "https://files.pushshift.io/reddit/",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "sec-edgar",
+      "label": "SEC EDGAR",
+      "url": "https://www.sec.gov/search-filings",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "courtlistener",
+      "label": "CourtListener",
+      "url": "https://www.courtlistener.com/help/api/bulk-data/",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "lmsys-chat-1m",
+      "label": "LMSYS-Chat-1M",
+      "url": "https://huggingface.co/datasets/lmsys/lmsys-chat-1m",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "wildchat-1m",
+      "label": "WildChat-1M",
+      "url": "https://huggingface.co/datasets/allenai/WildChat-1M",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "miradata",
+      "label": "MiraData",
+      "url": null,
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "laion-disco-12m",
+      "label": "LAION-DISCO-12M",
+      "url": "https://huggingface.co/datasets/laion/LAION-DISCO-12M",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "open-images",
+      "label": "Open Images",
+      "url": "https://storage.googleapis.com/openimages/web/index.html",
+      "edition_of": null,
+      "based_on": null
+    },
+    {
+      "id": "conceptual-captions-3m",
+      "label": "Conceptual Captions 3M",
+      "url": null,
       "edition_of": null,
       "based_on": null
     }
   ],
   "edges": [
     {
-      "model": "Q112",
-      "dataset": "Q55",
+      "model": "gpt-3",
+      "dataset": "common-crawl",
+      "stage": null
+    },
+    {
+      "model": "gpt-3",
+      "dataset": "webtext2",
+      "stage": null
+    },
+    {
+      "model": "gpt-3",
+      "dataset": "books1",
+      "stage": null
+    },
+    {
+      "model": "gpt-3",
+      "dataset": "books2",
+      "stage": null
+    },
+    {
+      "model": "gpt-3",
+      "dataset": "wikipedia",
+      "stage": null
+    },
+    {
+      "model": "gpt-neox-20b",
+      "dataset": "the-pile",
+      "stage": null
+    },
+    {
+      "model": "bloom",
+      "dataset": "roots-corpus",
+      "stage": null
+    },
+    {
+      "model": "falcon-40b-7b",
+      "dataset": "refinedweb-english",
+      "stage": null
+    },
+    {
+      "model": "falcon-40b-7b",
+      "dataset": "refinedweb-europe",
+      "stage": null
+    },
+    {
+      "model": "falcon-40b-7b",
+      "dataset": "falcon-books-corpus",
+      "stage": null
+    },
+    {
+      "model": "falcon-40b-7b",
+      "dataset": "falcon-conversations-corpus",
+      "stage": null
+    },
+    {
+      "model": "falcon-40b-7b",
+      "dataset": "falcon-code-corpus",
+      "stage": null
+    },
+    {
+      "model": "falcon-40b-7b",
+      "dataset": "falcon-technical-corpus",
+      "stage": null
+    },
+    {
+      "model": "bria",
+      "dataset": "getty-images-licensed",
+      "stage": null
+    },
+    {
+      "model": "bria",
+      "dataset": "alamy-licensed",
+      "stage": null
+    },
+    {
+      "model": "bria",
+      "dataset": "envato-licensed",
+      "stage": null
+    },
+    {
+      "model": "smollm3",
+      "dataset": "dclm-baseline-1.0",
       "stage": "pre-training"
     },
     {
-      "model": "Q112",
-      "dataset": "Q62",
+      "model": "smollm3",
+      "dataset": "fineweb-edu",
       "stage": "pre-training"
     },
     {
-      "model": "Q112",
-      "dataset": "Q52",
+      "model": "smollm3",
+      "dataset": "fineweb2-hq",
       "stage": "pre-training"
     },
     {
-      "model": "Q112",
-      "dataset": "Q53",
+      "model": "smollm3",
+      "dataset": "the-stack-v2",
       "stage": "pre-training"
     },
     {
-      "model": "Q112",
-      "dataset": "Q61",
+      "model": "smollm3",
+      "dataset": "pes2o",
       "stage": "pre-training"
     },
     {
-      "model": "Q112",
-      "dataset": "Q63",
+      "model": "smollm3",
+      "dataset": "finemath",
       "stage": "pre-training"
     },
     {
-      "model": "Q112",
-      "dataset": "Q64",
+      "model": "smollm3",
+      "dataset": "megamath",
       "stage": "pre-training"
     },
     {
-      "model": "Q112",
-      "dataset": "Q68",
+      "model": "smollm3",
+      "dataset": "stack-edu",
+      "stage": "pre-training"
+    },
+    {
+      "model": "smollm3",
+      "dataset": "smollm-corpus",
+      "stage": "pre-training"
+    },
+    {
+      "model": "smollm3",
+      "dataset": "issues-kaggle-notebooks",
+      "stage": "pre-training"
+    },
+    {
+      "model": "smollm3",
+      "dataset": "stackexchange-2025-md",
+      "stage": "pre-training"
+    },
+    {
+      "model": "smollm3",
+      "dataset": "dolmino-mix-1124",
+      "stage": "pre-training"
+    },
+    {
+      "model": "smollm3",
+      "dataset": "smoltalk2",
       "stage": "post-training"
     },
     {
-      "model": "Q112",
-      "dataset": "Q59",
-      "stage": "pre-training"
-    },
-    {
-      "model": "Q112",
-      "dataset": "Q60",
-      "stage": "pre-training"
-    },
-    {
-      "model": "Q112",
-      "dataset": "Q49",
-      "stage": "pre-training"
-    },
-    {
-      "model": "Q112",
-      "dataset": "Q57",
-      "stage": "pre-training"
-    },
-    {
-      "model": "Q112",
-      "dataset": "Q65",
-      "stage": "pre-training"
-    },
-    {
-      "model": "Q112",
-      "dataset": "Q66",
+      "model": "smollm3",
+      "dataset": "openmathreasoning",
       "stage": "post-training"
     },
     {
-      "model": "Q112",
-      "dataset": "Q67",
+      "model": "smollm3",
+      "dataset": "opencodereasoning",
       "stage": "post-training"
     },
     {
-      "model": "Q112",
-      "dataset": "Q69",
+      "model": "smollm3",
+      "dataset": "naturalreasoning",
       "stage": "post-training"
     },
     {
-      "model": "Q114",
-      "dataset": "Q39",
+      "model": "bielik",
+      "dataset": "culturax",
+      "stage": null
+    },
+    {
+      "model": "bielik",
+      "dataset": "hplt-v2.0",
+      "stage": null
+    },
+    {
+      "model": "bielik",
+      "dataset": "fineweb",
+      "stage": null
+    },
+    {
+      "model": "bielik",
+      "dataset": "fineweb-edu",
+      "stage": null
+    },
+    {
+      "model": "bielik",
+      "dataset": "slimpajama-627b",
+      "stage": null
+    },
+    {
+      "model": "bielik",
+      "dataset": "common-crawl",
+      "stage": null
+    },
+    {
+      "model": "bielik",
+      "dataset": "wikipedia",
+      "stage": null
+    },
+    {
+      "model": "bielik",
+      "dataset": "parliamentary-discourse-corpus-korpus-dyskursu-parlamentarnego",
+      "stage": null
+    },
+    {
+      "model": "bielik",
+      "dataset": "science-library-biblioteka-nauki",
+      "stage": null
+    },
+    {
+      "model": "bielik",
+      "dataset": "polish-court-rulings-legal-acts-and-regulations",
+      "stage": null
+    },
+    {
+      "model": "bielik",
+      "dataset": "europeana",
+      "stage": null
+    },
+    {
+      "model": "bielik",
+      "dataset": "polish-language-web-forums-thematic",
+      "stage": null
+    },
+    {
+      "model": "apertus-70b",
+      "dataset": "fineweb-edu-v1.0.0",
       "stage": "pre-training"
     },
     {
-      "model": "Q114",
-      "dataset": "Q54",
+      "model": "apertus-70b",
+      "dataset": "fineweb-hq",
       "stage": "pre-training"
     },
     {
-      "model": "Q114",
-      "dataset": "Q61",
+      "model": "apertus-70b",
+      "dataset": "dclm-edu",
       "stage": "pre-training"
     },
     {
-      "model": "Q114",
-      "dataset": "Q70",
+      "model": "apertus-70b",
+      "dataset": "fineweb2-hq",
+      "stage": "pre-training"
+    },
+    {
+      "model": "apertus-70b",
+      "dataset": "fineweb-2-v2.0.1",
+      "stage": "pre-training"
+    },
+    {
+      "model": "apertus-70b",
+      "dataset": "the-stack-dedup-v1.2",
+      "stage": "pre-training"
+    },
+    {
+      "model": "apertus-70b",
+      "dataset": "stackv2-edu-filtered",
+      "stage": "pre-training"
+    },
+    {
+      "model": "apertus-70b",
+      "dataset": "finemath",
+      "stage": "pre-training"
+    },
+    {
+      "model": "apertus-70b",
+      "dataset": "megamath",
+      "stage": "pre-training"
+    },
+    {
+      "model": "apertus-70b",
+      "dataset": "wikipedia",
+      "stage": "pre-training"
+    },
+    {
+      "model": "apertus-70b",
+      "dataset": "smoltalk2",
       "stage": "post-training"
     },
     {
-      "model": "Q114",
-      "dataset": "Q72",
+      "model": "apertus-70b",
+      "dataset": "euroblocks-sft-synthetic-1124",
       "stage": "post-training"
     },
     {
-      "model": "Q114",
-      "dataset": "Q105",
-      "stage": "pre-training"
-    },
-    {
-      "model": "Q114",
-      "dataset": "Q106",
-      "stage": "pre-training"
-    },
-    {
-      "model": "Q122",
-      "dataset": "Q103",
-      "stage": "pre-training"
-    },
-    {
-      "model": "Q114",
-      "dataset": "Q58",
-      "stage": "pre-training"
-    },
-    {
-      "model": "Q114",
-      "dataset": "Q71",
+      "model": "apertus-70b",
+      "dataset": "tulu-3-sft-olmo-2-mixture-0225",
       "stage": "post-training"
     },
     {
-      "model": "Q114",
-      "dataset": "Q50",
-      "stage": "pre-training"
-    },
-    {
-      "model": "Q114",
-      "dataset": "Q52",
-      "stage": "pre-training"
-    },
-    {
-      "model": "Q114",
-      "dataset": "Q60",
-      "stage": "pre-training"
-    },
-    {
-      "model": "Q117",
-      "dataset": "Q39",
-      "stage": "pre-training"
-    },
-    {
-      "model": "Q114",
-      "dataset": "Q66",
+      "model": "apertus-70b",
+      "dataset": "commercial-flan-collection-chain-of-thought",
       "stage": "post-training"
     },
     {
-      "model": "Q116",
-      "dataset": "Q65",
+      "model": "olmo-2",
+      "dataset": "olmo-mix-1124",
       "stage": "pre-training"
     },
     {
-      "model": "Q116",
-      "dataset": "Q71",
+      "model": "olmo-2",
+      "dataset": "dolmino-mix-1124",
+      "stage": "pre-training"
+    },
+    {
+      "model": "olmo-2",
+      "dataset": "tulu-3-sft-olmo-2-mixture-0225",
       "stage": "post-training"
     },
     {
-      "model": "Q116",
-      "dataset": "Q87",
+      "model": "eurollm-9b-22b",
+      "dataset": "fineweb-edu",
       "stage": "pre-training"
     },
     {
-      "model": "Q114",
-      "dataset": "Q104",
+      "model": "eurollm-9b-22b",
+      "dataset": "redpajama-data-v2",
       "stage": "pre-training"
     },
     {
-      "model": "Q117",
-      "dataset": "Q91",
+      "model": "eurollm-9b-22b",
+      "dataset": "wikipedia",
       "stage": "pre-training"
     },
     {
-      "model": "Q117",
-      "dataset": "Q92",
+      "model": "eurollm-9b-22b",
+      "dataset": "arxiv",
       "stage": "pre-training"
     },
     {
-      "model": "Q117",
-      "dataset": "Q49",
+      "model": "eurollm-9b-22b",
+      "dataset": "the-stack-dedup",
       "stage": "pre-training"
     },
     {
-      "model": "Q117",
-      "dataset": "Q56",
+      "model": "eurollm-9b-22b",
+      "dataset": "openwebmath",
       "stage": "pre-training"
     },
     {
-      "model": "Q119",
-      "dataset": "Q49",
+      "model": "eurollm-9b-22b",
+      "dataset": "europarl",
       "stage": "pre-training"
     },
     {
-      "model": "Q117",
-      "dataset": "Q93",
+      "model": "eurollm-9b-22b",
+      "dataset": "paracrawl",
       "stage": "pre-training"
     },
     {
-      "model": "Q117",
-      "dataset": "Q94",
-      "stage": "pre-training"
-    },
-    {
-      "model": "Q117",
-      "dataset": "Q95",
-      "stage": "pre-training"
-    },
-    {
-      "model": "Q117",
-      "dataset": "Q96",
+      "model": "eurollm-9b-22b",
+      "dataset": "euroblocks",
       "stage": "post-training"
     },
     {
-      "model": "Q118",
-      "dataset": "Q97",
+      "model": "teuken-7b",
+      "dataset": "opengpt-x-multilingual-corpus",
       "stage": "pre-training"
     },
     {
-      "model": "Q118",
-      "dataset": "Q98",
+      "model": "teuken-7b",
+      "dataset": "aya-dataset",
       "stage": "post-training"
     },
     {
-      "model": "Q118",
-      "dataset": "Q99",
+      "model": "teuken-7b",
+      "dataset": "aya-collection",
       "stage": "post-training"
     },
     {
-      "model": "Q119",
-      "dataset": "Q100",
+      "model": "salamandra",
+      "dataset": "colossal-community-oscar",
       "stage": "pre-training"
     },
     {
-      "model": "Q119",
-      "dataset": "Q101",
+      "model": "salamandra",
+      "dataset": "catalog",
       "stage": "pre-training"
     },
     {
-      "model": "Q107",
-      "dataset": "Q35",
+      "model": "salamandra",
+      "dataset": "fineweb-edu",
+      "stage": "pre-training"
+    },
+    {
+      "model": "poro-34b",
+      "dataset": "slimpajama-627b",
       "stage": null
     },
     {
-      "model": "Q107",
-      "dataset": "Q36",
+      "model": "poro-34b",
+      "dataset": "starcoder-data",
       "stage": null
     },
     {
-      "model": "Q107",
-      "dataset": "Q37",
+      "model": "poro-34b",
+      "dataset": "dolma",
       "stage": null
     },
     {
-      "model": "Q107",
-      "dataset": "Q38",
+      "model": "poro-34b",
+      "dataset": "finnish-web-curated-corpus",
       "stage": null
     },
     {
-      "model": "Q107",
-      "dataset": "Q39",
+      "model": "viking-33b",
+      "dataset": "slimpajama-627b",
       "stage": null
     },
     {
-      "model": "Q108",
-      "dataset": "Q40",
+      "model": "viking-33b",
+      "dataset": "starcoder-data",
       "stage": null
     },
     {
-      "model": "Q109",
-      "dataset": "Q41",
+      "model": "viking-33b",
+      "dataset": "mc4",
       "stage": null
     },
     {
-      "model": "Q110",
-      "dataset": "Q42",
+      "model": "viking-33b",
+      "dataset": "finnish-web-curated-corpus",
       "stage": null
     },
     {
-      "model": "Q110",
-      "dataset": "Q43",
+      "model": "pleias-1.0",
+      "dataset": "common-corpus",
+      "stage": "pre-training"
+    },
+    {
+      "model": "olmo-3",
+      "dataset": "dolma-3-mix",
+      "stage": "pre-training"
+    },
+    {
+      "model": "olmo-3",
+      "dataset": "dolma-3-dolmino-mix",
+      "stage": "pre-training"
+    },
+    {
+      "model": "olmo-3",
+      "dataset": "dolci",
+      "stage": "post-training"
+    },
+    {
+      "model": "k2-v2",
+      "dataset": "txt360",
+      "stage": "pre-training"
+    },
+    {
+      "model": "k2-v2",
+      "dataset": "txt360-midas",
+      "stage": "pre-training"
+    },
+    {
+      "model": "k2-v2",
+      "dataset": "txt360-3efforts",
+      "stage": "post-training"
+    },
+    {
+      "model": "apertus-1.5",
+      "dataset": "fineweb-2",
+      "stage": "pre-training"
+    },
+    {
+      "model": "apertus-1.5",
+      "dataset": "dclm-edu",
+      "stage": "pre-training"
+    },
+    {
+      "model": "apertus-1.5",
+      "dataset": "finemath",
+      "stage": "pre-training"
+    },
+    {
+      "model": "apertus-1.5",
+      "dataset": "megamath",
+      "stage": "pre-training"
+    },
+    {
+      "model": "apertus-1.5",
+      "dataset": "stack-edu",
+      "stage": "pre-training"
+    },
+    {
+      "model": "apertus-1.5",
+      "dataset": "finetranslations",
+      "stage": "pre-training"
+    },
+    {
+      "model": "apertus-1.5",
+      "dataset": "nemotron-cc-v2.1",
+      "stage": "pre-training"
+    },
+    {
+      "model": "apertus-1.5",
+      "dataset": "finepdfs-edu",
+      "stage": "pre-training"
+    },
+    {
+      "model": "apertus-1.5",
+      "dataset": "multi-legal-pile",
+      "stage": "pre-training"
+    },
+    {
+      "model": "apertus-1.5",
+      "dataset": "nemotron-pretraining-code-v1",
+      "stage": "pre-training"
+    },
+    {
+      "model": "apertus-1.5",
+      "dataset": "common-voice-24",
+      "stage": "pre-training"
+    },
+    {
+      "model": "apertus-1.5",
+      "dataset": "gigaspeech",
+      "stage": "pre-training"
+    },
+    {
+      "model": "apertus-1.5",
+      "dataset": "peoples-speech",
+      "stage": "pre-training"
+    },
+    {
+      "model": "apertus-1.5",
+      "dataset": "voxpopuli",
+      "stage": "pre-training"
+    },
+    {
+      "model": "apertus-1.5",
+      "dataset": "libriheavy",
+      "stage": "pre-training"
+    },
+    {
+      "model": "apertus-1.5",
+      "dataset": "omnilingual-asr-corpus",
+      "stage": "pre-training"
+    },
+    {
+      "model": "apertus-1.5",
+      "dataset": "granary",
+      "stage": "pre-training"
+    },
+    {
+      "model": "apertus-1.5",
+      "dataset": "mint-1t",
+      "stage": "pre-training"
+    },
+    {
+      "model": "apertus-1.5",
+      "dataset": "recap-datacomp-1b",
+      "stage": "pre-training"
+    },
+    {
+      "model": "apertus-1.5",
+      "dataset": "laion-aesthetics-12m",
+      "stage": "pre-training"
+    },
+    {
+      "model": "apertus-1.5",
+      "dataset": "llava-onevision-1.5-mid-training-85m",
+      "stage": "pre-training"
+    },
+    {
+      "model": "apertus-1.5",
+      "dataset": "medtrinity-25m",
+      "stage": "pre-training"
+    },
+    {
+      "model": "apertus-1.5",
+      "dataset": "commoncatalog-cc-by",
+      "stage": "pre-training"
+    },
+    {
+      "model": "apertus-1.5",
+      "dataset": "pd12m",
+      "stage": "pre-training"
+    },
+    {
+      "model": "apertus-1.5",
+      "dataset": "dolci",
+      "stage": "post-training"
+    },
+    {
+      "model": "prelude-9b",
+      "dataset": "dclm-baseline-1.0",
+      "stage": "pre-training"
+    },
+    {
+      "model": "prelude-9b",
+      "dataset": "nemotron-cc",
+      "stage": "pre-training"
+    },
+    {
+      "model": "prelude-9b",
+      "dataset": "finepdfs",
+      "stage": "pre-training"
+    },
+    {
+      "model": "prelude-9b",
+      "dataset": "hplt-v3.0",
+      "stage": "pre-training"
+    },
+    {
+      "model": "prelude-9b",
+      "dataset": "mt-nemotron-cc-multisynt",
+      "stage": "pre-training"
+    },
+    {
+      "model": "prelude-9b",
+      "dataset": "finepdfs-edu",
+      "stage": "pre-training"
+    },
+    {
+      "model": "prelude-9b",
+      "dataset": "starcoder-data",
+      "stage": "pre-training"
+    },
+    {
+      "model": "prelude-9b",
+      "dataset": "olmo-mix-1124",
+      "stage": "pre-training"
+    },
+    {
+      "model": "prelude-9b",
+      "dataset": "megamath",
+      "stage": "pre-training"
+    },
+    {
+      "model": "prelude-9b",
+      "dataset": "finemath",
+      "stage": "pre-training"
+    },
+    {
+      "model": "luciole",
+      "dataset": "fineweb-2",
+      "stage": "pre-training"
+    },
+    {
+      "model": "luciole",
+      "dataset": "fineweb2-hq",
+      "stage": "pre-training"
+    },
+    {
+      "model": "luciole",
+      "dataset": "fineweb-edu",
+      "stage": "pre-training"
+    },
+    {
+      "model": "luciole",
+      "dataset": "dolmino-mix-1124",
+      "stage": "pre-training"
+    },
+    {
+      "model": "luciole",
+      "dataset": "culturax",
+      "stage": "pre-training"
+    },
+    {
+      "model": "luciole",
+      "dataset": "hplt-v2.0",
+      "stage": "pre-training"
+    },
+    {
+      "model": "luciole",
+      "dataset": "wikipedia",
+      "stage": "pre-training"
+    },
+    {
+      "model": "luciole",
+      "dataset": "common-corpus",
+      "stage": "pre-training"
+    },
+    {
+      "model": "luciole",
+      "dataset": "europarl",
+      "stage": "pre-training"
+    },
+    {
+      "model": "luciole",
+      "dataset": "common-pile",
+      "stage": "pre-training"
+    },
+    {
+      "model": "luciole",
+      "dataset": "stack-exchange-data-dump",
+      "stage": "pre-training"
+    },
+    {
+      "model": "luciole",
+      "dataset": "arxiv",
+      "stage": "pre-training"
+    },
+    {
+      "model": "luciole",
+      "dataset": "hal",
+      "stage": "pre-training"
+    },
+    {
+      "model": "luciole",
+      "dataset": "project-gutenberg",
+      "stage": "pre-training"
+    },
+    {
+      "model": "luciole",
+      "dataset": "gallica",
+      "stage": "pre-training"
+    },
+    {
+      "model": "luciole",
+      "dataset": "starcoder-data",
+      "stage": "pre-training"
+    },
+    {
+      "model": "luciole",
+      "dataset": "stack-edu",
+      "stage": "pre-training"
+    },
+    {
+      "model": "luciole",
+      "dataset": "opencodereasoning",
+      "stage": "pre-training"
+    },
+    {
+      "model": "luciole",
+      "dataset": "finemath",
+      "stage": "pre-training"
+    },
+    {
+      "model": "luciole",
+      "dataset": "infimm-webmath",
+      "stage": "pre-training"
+    },
+    {
+      "model": "luciole",
+      "dataset": "megamath",
+      "stage": "pre-training"
+    },
+    {
+      "model": "luciole",
+      "dataset": "mathpile-commercial",
+      "stage": "pre-training"
+    },
+    {
+      "model": "luciole",
+      "dataset": "aya-dataset",
+      "stage": "pre-training"
+    },
+    {
+      "model": "luciole",
+      "dataset": "claire-dialogue-corpora",
+      "stage": "pre-training"
+    },
+    {
+      "model": "luciole",
+      "dataset": "nemotron-post-training-dataset-v2",
+      "stage": "pre-training"
+    },
+    {
+      "model": "luciole",
+      "dataset": "openthoughts3-1.2m",
+      "stage": "pre-training"
+    },
+    {
+      "model": "luciole",
+      "dataset": "openmathinstruct-1",
+      "stage": "pre-training"
+    },
+    {
+      "model": "luciole",
+      "dataset": "synth",
+      "stage": "pre-training"
+    },
+    {
+      "model": "luciole",
+      "dataset": "croissantaligned",
+      "stage": "pre-training"
+    },
+    {
+      "model": "luciole",
+      "dataset": "paradocs",
+      "stage": "pre-training"
+    },
+    {
+      "model": "pllum-2512",
+      "dataset": "common-crawl",
+      "stage": "pre-training"
+    },
+    {
+      "model": "pllum-2512",
+      "dataset": "wikipedia",
+      "stage": "pre-training"
+    },
+    {
+      "model": "pllum-2512",
+      "dataset": "redpajama",
+      "stage": "pre-training"
+    },
+    {
+      "model": "pllum-2512",
+      "dataset": "fineweb-edu",
+      "stage": "pre-training"
+    },
+    {
+      "model": "pllum-2512",
+      "dataset": "fineweb",
+      "stage": "pre-training"
+    },
+    {
+      "model": "pllum-2512",
+      "dataset": "plwordnet-slowosiec",
+      "stage": "pre-training"
+    },
+    {
+      "model": "baguettotron-monad",
+      "dataset": "synth",
+      "stage": "pre-training"
+    },
+    {
+      "model": "kolibri-1",
+      "dataset": "common-crawl",
       "stage": null
     },
     {
-      "model": "Q110",
-      "dataset": "Q44",
+      "model": "kolibri-1",
+      "dataset": "nemotron-cc-v2",
       "stage": null
     },
     {
-      "model": "Q110",
-      "dataset": "Q45",
+      "model": "kolibri-1",
+      "dataset": "nemotron-cc-v2.1",
       "stage": null
     },
     {
-      "model": "Q110",
-      "dataset": "Q46",
+      "model": "kolibri-1",
+      "dataset": "nemotron-pretraining-sft-v1",
       "stage": null
     },
     {
-      "model": "Q110",
-      "dataset": "Q47",
+      "model": "kolibri-1",
+      "dataset": "hplt-v3.0",
       "stage": null
     },
     {
-      "model": "Q113",
-      "dataset": "Q35",
+      "model": "kolibri-1",
+      "dataset": "finepdfs",
       "stage": null
     },
     {
-      "model": "Q113",
-      "dataset": "Q39",
+      "model": "kolibri-1",
+      "dataset": "the-stack-v3",
       "stage": null
     },
     {
-      "model": "Q113",
-      "dataset": "Q48",
+      "model": "kolibri-1",
+      "dataset": "nemotron-pretraining-specialized-v1",
       "stage": null
     },
     {
-      "model": "Q113",
-      "dataset": "Q49",
+      "model": "domyn-large",
+      "dataset": "dclm-baseline-1.0",
+      "stage": "pre-training"
+    },
+    {
+      "model": "domyn-large",
+      "dataset": "the-stack-v2",
+      "stage": "pre-training"
+    },
+    {
+      "model": "domyn-large",
+      "dataset": "hplt",
+      "stage": "pre-training"
+    },
+    {
+      "model": "domyn-large",
+      "dataset": "fineweb-2",
+      "stage": "pre-training"
+    },
+    {
+      "model": "domyn-large",
+      "dataset": "proof-pile-2",
+      "stage": "pre-training"
+    },
+    {
+      "model": "domyn-large",
+      "dataset": "wikipedia",
+      "stage": "pre-training"
+    },
+    {
+      "model": "fastwebmiia",
+      "dataset": "common-crawl",
       "stage": null
     },
     {
-      "model": "Q111",
-      "dataset": "Q84",
+      "model": "fastwebmiia",
+      "dataset": "redpajama",
       "stage": null
     },
     {
-      "model": "Q111",
-      "dataset": "Q85",
+      "model": "fastwebmiia",
+      "dataset": "fineweb-edu",
       "stage": null
     },
     {
-      "model": "Q111",
-      "dataset": "Q86",
+      "model": "fastwebmiia",
+      "dataset": "wikipedia",
       "stage": null
     },
     {
-      "model": "Q113",
-      "dataset": "Q73",
+      "model": "nemotron-3-3.5",
+      "dataset": "common-crawl",
       "stage": null
     },
     {
-      "model": "Q113",
-      "dataset": "Q76",
+      "model": "nemotron-3-3.5",
+      "dataset": "cc-news",
       "stage": null
     },
     {
-      "model": "Q113",
-      "dataset": "Q77",
+      "model": "nemotron-3-3.5",
+      "dataset": "wikipedia",
       "stage": null
     },
     {
-      "model": "Q113",
-      "dataset": "Q79",
+      "model": "nemotron-3-3.5",
+      "dataset": "fineweb-2",
       "stage": null
     },
     {
-      "model": "Q113",
-      "dataset": "Q80",
+      "model": "nemotron-3-3.5",
+      "dataset": "finepdfs",
       "stage": null
     },
     {
-      "model": "Q113",
-      "dataset": "Q81",
+      "model": "nemotron-3-3.5",
+      "dataset": "essential-web-v1.0",
       "stage": null
     },
     {
-      "model": "Q113",
-      "dataset": "Q82",
+      "model": "nemotron-3-3.5",
+      "dataset": "common-pile",
       "stage": null
     },
     {
-      "model": "Q113",
-      "dataset": "Q83",
+      "model": "nemotron-3-3.5",
+      "dataset": "megamath",
       "stage": null
     },
     {
-      "model": "Q120",
-      "dataset": "Q77",
+      "model": "nemotron-3-3.5",
+      "dataset": "finemath",
       "stage": null
     },
     {
-      "model": "Q121",
-      "dataset": "Q74",
+      "model": "nemotron-3-3.5",
+      "dataset": "arxiv",
       "stage": null
     },
     {
-      "model": "Q121",
-      "dataset": "Q77",
+      "model": "nemotron-3-3.5",
+      "dataset": "pes2o",
       "stage": null
     },
     {
-      "model": "Q120",
-      "dataset": "Q88",
+      "model": "nemotron-3-3.5",
+      "dataset": "stack-exchange-data-dump",
       "stage": null
     },
     {
-      "model": "Q120",
-      "dataset": "Q89",
+      "model": "nemotron-3-3.5",
+      "dataset": "reddit-pushshift",
       "stage": null
     },
     {
-      "model": "Q121",
-      "dataset": "Q89",
+      "model": "nemotron-3-3.5",
+      "dataset": "sec-edgar",
       "stage": null
     },
     {
-      "model": "Q120",
-      "dataset": "Q102",
+      "model": "nemotron-3-3.5",
+      "dataset": "courtlistener",
       "stage": null
     },
     {
-      "model": "Q121",
-      "dataset": "Q102",
+      "model": "nemotron-3-3.5",
+      "dataset": "lmsys-chat-1m",
+      "stage": null
+    },
+    {
+      "model": "nemotron-3-3.5",
+      "dataset": "wildchat-1m",
+      "stage": null
+    },
+    {
+      "model": "nemotron-3-3.5",
+      "dataset": "miradata",
+      "stage": null
+    },
+    {
+      "model": "nemotron-3-3.5",
+      "dataset": "laion-disco-12m",
+      "stage": null
+    },
+    {
+      "model": "nemotron-3-3.5",
+      "dataset": "open-images",
+      "stage": null
+    },
+    {
+      "model": "nemotron-3-3.5",
+      "dataset": "conceptual-captions-3m",
+      "stage": null
+    },
+    {
+      "model": "nemotron-3-3.5",
+      "dataset": "mint-1t",
+      "stage": null
+    },
+    {
+      "model": "gpt-6-astra",
+      "dataset": "common-crawl",
+      "stage": null
+    },
+    {
+      "model": "claude-opus-5.5",
+      "dataset": "common-crawl",
+      "stage": null
+    },
+    {
+      "model": "mai-thinking-1",
+      "dataset": "common-crawl",
+      "stage": null
+    },
+    {
+      "model": "mai-thinking-1",
+      "dataset": "wikipedia",
+      "stage": null
+    },
+    {
+      "model": "mistral-large-3",
+      "dataset": "common-crawl",
+      "stage": null
+    },
+    {
+      "model": "command-a-plus",
+      "dataset": "common-crawl",
+      "stage": null
+    },
+    {
+      "model": "deepseek-v4",
+      "dataset": "common-crawl",
+      "stage": null
+    },
+    {
+      "model": "deepseek-v4",
+      "dataset": "stack-exchange-data-dump",
+      "stage": null
+    },
+    {
+      "model": "minimax-m3",
+      "dataset": "common-crawl",
+      "stage": null
+    },
+    {
+      "model": "hy3",
+      "dataset": "common-crawl",
+      "stage": null
+    },
+    {
+      "model": "inkling",
+      "dataset": "common-crawl",
       "stage": null
     }
   ]

@@ -1,0 +1,42 @@
+id,name,description,developer,publication_date,knowledge_cutoff,parameter_count,hf_id,gpai_summary_url,paper_url,based_on,wikibase_id
+gpt-3,GPT-3,175B-parameter autoregressive language model by OpenAI.,openai,2020-05-28,,,,,https://arxiv.org/abs/2005.14165,,Q107
+gpt-neox-20b,GPT-NeoX-20B,20B-parameter autoregressive language model by EleutherAI.,eleutherai,2022-02-09,,20000000000,EleutherAI/gpt-neox-20b,,https://arxiv.org/pdf/2204.06745,,Q108
+bloom,BLOOM,Multilingual large language model from the BigScience workshop.,bigscience,2022-07-12,,,,,https://arxiv.org/abs/2211.05100,,Q109
+falcon-40b-7b,Falcon (40B / 7B),Open language models by the Technology Innovation Institute.,technology-innovation-institute,2023-05-25,,,tiiuae/falcon-40b,,,,Q110
+bria,Bria,"4B-parameter open text-to-image model by Bria AI, trained exclusively on licensed image data. Sources per public announcements (the GPAI summary PDF is access-gated).",bria-ai,2025-06-26,,4000000000,,https://drive.google.com/file/d/13BhHQhd7vcDArPmpBrl_b2FpdBqkYU4n/view,,,Q111
+smollm3,SmolLM3,Small open language model by Hugging Face.,hugging-face,2025-07-08,,,,https://huggingface.co/spaces/hfmlsoc/smollm3-eu-data-transparency,,,Q112
+bielik,Bielik,Polish large language model (11B v3) by SpeakLeash.,speakleash-bielik,2025-07-30,,,,https://bielik.ai/downloads/Bielik%2011B%20v3%20EU%20Public%20Summary.pdf,https://arxiv.org/abs/2505.02410,,Q113
+apertus-70b,Apertus (70B),Open multilingual model by the Swiss AI Initiative (EPFL / ETH).,swiss-ai-initiative,2025-09-02,2024-03,,,https://huggingface.co/swiss-ai/Apertus-70B-2509/blob/main/Apertus_EU_Public_Summary.pdf,,,Q114
+olmo-2,OLMo 2,Fully-open dense LLM family (7B/13B/32B) by the Allen Institute for AI.,allen-institute-for-ai,2024-11-26,,,allenai/OLMo-2-1124-7B,,https://arxiv.org/abs/2501.00656,,Q116
+eurollm-9b-22b,EuroLLM (9B / 22B),"Open multilingual LLM covering all official EU languages, by the EuroLLM consortium.",eurollm-consortium,2024-12-02,,,,,https://arxiv.org/abs/2506.04079,,Q117
+teuken-7b,Teuken-7B,"Multilingual European LLM by the OpenGPT-X consortium, supporting 24 EU languages.",opengpt-x,2024-11-26,2023-09,7000000000,openGPT-X/Teuken-7B-instruct-v0.6,,,,Q118
+salamandra,Salamandra,"Highly multilingual open LLM family (2B/7B/40B) trained on 35 European languages, by the Barcelona Supercomputing Center.",barcelona-supercomputing-center,2024-09-30,,,BSC-LT/salamandra-7b,,https://arxiv.org/abs/2502.08489,,Q119
+poro-34b,Poro-34B,"Open Finnish/English/code LLM by LumiOpen (TurkuNLP, Silo AI, HPLT).",lumiopen,2024-04,,34000000000,LumiOpen/Poro-34B,,https://arxiv.org/abs/2404.01856,,Q120
+viking-33b,Viking-33B,Open Nordic-languages + English + code LLM by LumiOpen.,lumiopen,2024-05,,33000000000,LumiOpen/Viking-33B,,,,Q121
+pleias-1.0,Pleias 1.0,"Family of small multilingual models (350M/1.2B/3B) by Pleias, trained exclusively on the fully-open Common Corpus — compliant-by-design on data provenance.",pleias,2024-12-05,,,PleIAs/Pleias-Pico,https://pleias.ai/training-content/pleias-1,,,Q122
+phi-4,Phi-4,"14B text-only model by Microsoft. Its data summary card discloses only data categories (filtered web, educational, code, licensed academic books, Q&A, synthetic textbook data), not named datasets — so no trained_on links are recorded.",microsoft,2024-12-12,2024-06-30,,microsoft/phi-4,https://huggingface.co/microsoft/phi-4/blob/main/data_summary_card.md,,,Q123
+olmo-3,Olmo 3,Fully open 7B/32B model family by AI2.,allen-institute-for-ai,2025-11-20,2024-12,,allenai/Olmo-3-1125-32B,,https://arxiv.org/abs/2512.13961,,
+k2-v2,K2-V2,Fully open 70B model by LLM360 / MBZUAI.,llm360,2025-12-05,,,LLM360/K2-V2,,https://www.llm360.ai/reports/K2_V2_report.pdf,,
+apertus-1.5,Apertus 1.5,Open multimodal 8B/70B models by the Swiss AI Initiative.,swiss-ai-initiative,2026-07-24,2026-04-28,,,https://github.com/swiss-ai/apertus-legal/blob/main/apertus_1.5/Apertus_1_5_EU_Public_Summary.pdf,,apertus-70b,
+prelude-9b,Prelude 9B,First open base model of the OpenEuroLLM consortium.,openeurollm,2026-12-02,,,openeurollm/prelude-base,https://huggingface.co/openeurollm/prelude-base/blob/main/figures/Prelude-9b-Public_Summary_of_Training_Content_for_GeneralPurpose_AI_models.docx.pdf,,,
+luciole,Luciole,Open base models by OpenLLM France (LINAGORA). Principal sources only: the corpus card lists 87 configurations.,openllm-france,2026-06-02,,,,https://dl.labs.linagora.com/files/models/OpenLLM-France/AI_Act_summaries/Luciole_Base_Training_Content_Summary.pdf,,,
+pllum-2512,PLLuM 2512,"Polish 4B/8B/12B base models, continued pre-training of Gemma 3, Llama 3.1 and Mistral Nemo.",ministry-of-digital-affairs-of-poland,2026-05-21,,,CYFRAGOVPL/PLLuM-12B-base-2512,https://huggingface.co/CYFRAGOVPL/PLLuM-12B-base-2512/blob/main/PLLuM_2512_base_Public_Summary_of_Training_Content.pdf,,,
+baguettotron-monad,Baguettotron / Monad,Small reasoning models by Pleias trained only on synthetic data.,pleias,2025-11-10,,,PleIAs/Baguettotron,https://pleias.ai/training-content/baguettotron-monad,,,
+kolibri-1,Kolibri-1,English and German text model by Aleph Alpha.,aleph-alpha,2026-10-03,,,,https://aleph-alpha.com/downloads/Kolibri_1_-_Sufficiently_Detailed_Summary.pdf,,,
+domyn-large,Domyn Large,"Text model by Domyn, derived from Colosseum 355B.",domyn,2026-03-20,2024-09,,,https://www.domyn.com/summary-of-training-data/domyn-large,,,
+fastwebmiia,FastwebMIIA,Italian and English 7B model by Fastweb.,fastweb,2025-05-29,,,,https://www.fastweb.it/grandi-aziende/artificial-intelligence/fastweb-miia/documentazione-trasparenza-ai/sintesi%20contenuti%20training.pdf,,,
+nemotron-3-3.5,Nemotron 3 / 3.5,Open-weight multimodal model family by NVIDIA.,nvidia,2025-12-15,,,,https://developer.download.nvidia.com/assets/nemo/docs/public-summary-of-training-content-for-nvidia-nemotron.pdf,,,
+gpt-6-astra,GPT-6 Astra,Multimodal model by OpenAI.,openai,2026-09-03,,,,https://cdn.openai.com/pdf/gpt-6-astra-eu-ai-act-public-summary-of-training-content.pdf,,,
+claude-opus-5.5,Claude Opus 5.5,Text and image model by Anthropic.,anthropic,2026-09-22,,,,https://trust.anthropic.com/resources,,,
+gemini-3-pro,Gemini 3 Pro,Multimodal model family by Google. Its public summary names no dataset.,google,2025-11,,,,https://gtt.harshp.com/archive/Gemini_2026_07_21.pdf,,,
+muse-spark,Muse Spark,Multimodal model by Meta. Its public summary names no dataset.,meta-ai,2026-04-08,,,,https://transparency.meta.com/reports/regulatory-transparency-reports/,,,
+mai-thinking-1,MAI-Thinking-1,Reasoning model by Microsoft.,microsoft,2026-08-12,,,,https://gtt.harshp.com/archive/MAI_Thinking_1_2026_09_11.pdf,,,
+nova-2-lite,Nova 2 Lite,Multimodal model by Amazon. Its public summary names no dataset.,amazon,2025-12-02,,,,https://docs.aws.amazon.com/ai/responsible-ai/nova-2-lite/overview.html,,,
+grok-4.5,Grok 4.5,Multimodal model by xAI. Its public summary names no dataset.,xai,2026-07-14,,,,https://media.x.ai/v1/website/public-summary-of-training-content-for-grok-4.5_8jul2026.docx-fc25014a.pdf,,,
+mistral-large-3,Mistral Large 3,Text and image model by Mistral AI.,mistral-ai,2025-12-02,,,,https://legal.mistral.ai/ai-governance/models/mistral-large-3,,,
+command-a-plus,Command A+,Enterprise model by Cohere.,cohere,2026-05-20,,,,https://docs.cohere.com/docs/command-a-plus,,,
+deepseek-v4,DeepSeek-V4,Text model by DeepSeek.,deepseek,2026-04-24,,,,https://cdn.deepseek.com/policies/DeepSeek_Template_for_the_Public_Summary_of_Training_Content_for_GeneralPurpose_AI_model.pdf,,,
+seed-2.0-pro,Seed 2.0 Pro,Multimodal model by ByteDance. Its public summary names no dataset.,bytedance,2026-03,,,,https://seed.bytedance.com/transparency,,,
+minimax-m3,MiniMax-M3,Multimodal model by MiniMax.,minimax,2026-06-01,,,,https://file.cdn.minimax.io/public/0674772e-317a-4928-8af9-2489903d1c09.pdf,,,
+hy3,Hy3,Text model by Tencent.,tencent,2026-07-06,,,,https://hy.tencent.ai/legal/Hy3-Training-Data-Summary-20260820.pdf,,,
+inkling,Inkling,Multimodal model by Thinking Machines Lab.,thinking-machines-lab,2026-07-15,,,,https://thinkingmachines.ai/documents/inkling-public-summary-training-content.pdf,,,

@@ -7,10 +7,10 @@ neighborhood, a stats line, and a filter toggle (with sources / GPAI notice). Or
 datasets (no model) are dropped at render time; graph.json stays the complete data artifact.
 
 Data is embedded inline so the HTML is a single self-contained file (works on GitHub Pages
-and from file://). Re-run after pull_kg.py.
+and from file://). Re-run after build_graph.py.
 
 Usage:
-    python render_viz.py
+    python prep_viz.py
 """
 
 import os
@@ -97,7 +97,7 @@ TEMPLATE = string.Template("""<!DOCTYPE html>
   <div id="legend-hint" class="muted">ⓘ hover for legend &amp; tips</div>
 </div>
 <div id="net"></div>
-<div id="license"><a href="https://public-ai-data-sources.wikibase.cloud/" target="_blank">data</a> under <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank">CC0</a> &middot; <a href="https://github.com/mrmvn/public-ai-data-viz" target="_blank">code</a> under <a href="https://www.gnu.org/licenses/agpl-3.0.html" target="_blank">AGPL 3.0</a></div>
+<div id="license"><a href="https://github.com/mrmvn/public-ai-data-viz/tree/main/data" target="_blank">data</a> under <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank">CC0</a> &middot; <a href="https://github.com/mrmvn/public-ai-data-viz" target="_blank">code</a> under <a href="https://www.gnu.org/licenses/agpl-3.0.html" target="_blank">AGPL 3.0</a></div>
 <script>
 const GRAPH = $graph;
 const MODELS_WITH_SOURCES = new Set(GRAPH.edges.map(e => e.model));   // disclosed >=1 dataset
@@ -114,7 +114,8 @@ const AXIS_GAP = 200;                  // px from model column to the time axis
 // EU AI Act / GPAI milestones drawn as horizontal reference lines on the time axis
 const GPAI_DATES = [
   { date: "2024-08-01", label: "EU AI Act enters into force" },
-  { date: "2025-08-02", label: "GPAI rules apply" }
+  { date: "2025-08-02", label: "GPAI rules apply" },
+  { date: "2026-08-02", label: "GPAI enforcement starts" }
 ];
 
 const nodesDS = new vis.DataSet();
@@ -188,15 +189,26 @@ function build(mode) {
     const times = dated.map(T);
     const minT = times.length ? Math.min(...times) : 0;
     const maxT = times.length ? Math.max(...times) : 1;
-    const half = Math.max(datasets.length * STEP, models.length * MODEL_STEP * 1.6, 10 * STEP) / 2;
+    const MINGAP = MODEL_STEP * 0.92;
+    const lines = GPAI_DATES.map(g => Date.parse(g.date)).filter(t => t >= minT && t <= maxT);
+    // tall enough for all models released between two milestone lines to fit between them
+    const needed = lines.slice(1).map((t, i) =>
+      times.filter(x => x >= lines[i] && x < t).length * MINGAP * (maxT - minT) / (t - lines[i]));
+    const half = Math.max(datasets.length * STEP, models.length * MODEL_STEP * 1.6, 10 * STEP, ...needed) / 2;
     yTop = -half; yBottom = half;
     const scaleY = t => (maxT === minT) ? 0 : yTop + (t - minT) / (maxT - minT) * (yBottom - yTop);
     // place in date order, nudging apart so clustered releases don't overlap
-    let prevY = -Infinity; const MINGAP = MODEL_STEP * 0.92;
-    dated.slice().sort((a,b) => T(a) - T(b)).forEach(m => {
-      let y = scaleY(T(m));
-      if (y < prevY + MINGAP) y = prevY + MINGAP;
-      modelY[m.id] = y; prevY = y;
+    let prevY = -Infinity;
+    const sorted = dated.slice().sort((a,b) => T(a) - T(b));
+    sorted.forEach(m => {
+      const floor = Math.max(-Infinity, ...lines.filter(t => t <= T(m)).map(t => scaleY(t) + MINGAP / 2));
+      modelY[m.id] = prevY = Math.max(scaleY(T(m)), prevY + MINGAP, floor);
+    });
+    // then push back up any model nudged past a milestone line it was released before
+    let nextY = Infinity;
+    sorted.slice().reverse().forEach(m => {
+      const ceil = Math.min(Infinity, ...lines.filter(t => t > T(m)).map(t => scaleY(t) - MINGAP / 2));
+      modelY[m.id] = nextY = Math.min(modelY[m.id], nextY - MINGAP, ceil);
     });
     models.filter(m => !m.publication_date).forEach(m => { prevY += MINGAP; modelY[m.id] = prevY; });
     axisX = COL_X + AXIS_GAP;

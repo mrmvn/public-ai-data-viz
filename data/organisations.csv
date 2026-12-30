@@ -1,0 +1,39 @@
+id,name,wikidata,wikibase_id
+openai,OpenAI,Q21708200,Q14
+eleutherai,EleutherAI,,Q15
+bigscience,BigScience,,Q16
+technology-innovation-institute,Technology Innovation Institute,,Q17
+bria-ai,Bria AI,,Q18
+hugging-face,Hugging Face,,Q19
+speakleash-bielik,SpeakLeash / Bielik,,Q20
+swiss-ai-initiative,Swiss AI Initiative,,Q21
+microsoft,Microsoft,Q2283,Q22
+ml-foundations,ML Foundations,,Q23
+bigcode,BigCode,,Q24
+allen-institute-for-ai,Allen Institute for AI,Q24839561,Q25
+llm360,LLM360,,Q26
+nvidia,NVIDIA,Q182477,Q27
+meta-ai,Meta AI,,Q28
+cerebras,Cerebras,,Q29
+eurollm-consortium,EuroLLM consortium,,Q30
+opengpt-x,OpenGPT-X,,Q31
+barcelona-supercomputing-center,Barcelona Supercomputing Center,Q3520306,Q32
+lumiopen,LumiOpen,,Q33
+pleias,Pleias,,Q34
+aleph-alpha,Aleph Alpha,,
+amazon,Amazon,,
+anthropic,Anthropic,,
+bytedance,ByteDance,,
+cohere,Cohere,,
+deepseek,DeepSeek,,
+domyn,Domyn,,
+fastweb,Fastweb,,
+google,Google,,
+minimax,MiniMax,,
+ministry-of-digital-affairs-of-poland,Ministry of Digital Affairs of Poland,,
+mistral-ai,Mistral AI,,
+openeurollm,OpenEuroLLM,,
+openllm-france,OpenLLM France,,
+tencent,Tencent,,
+thinking-machines-lab,Thinking Machines Lab,,
+xai,xAI,,
